@@ -1,0 +1,12 @@
+# Source registry. Every claim in content/conditions/*.yml points at one of these.
+#
+# Required per source: id, title, publisher, year.
+# Set placeholder: true while the real reference has not been entered.
+# The validator blocks a placeholder source from backing a PUBLISHED claim.
+#
+# Nothing here yet. Add references as you source the first pilot conditions —
+# ICMR Standard Treatment Guidelines, WHO guidance, national programme
+# guidance (NPCDCS / NTEP / NVBDCP), BNF or the Indian Pharmacopoeia.
+# Do not invent a citation to make the validator pass. Leave it empty instead.
+
+sources: []

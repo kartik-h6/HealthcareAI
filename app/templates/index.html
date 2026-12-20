@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block title %}{{ app_name }} — symptom triage{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <h1>Symptom triage and patient education</h1>
+  <p class="lead">
+    Select the symptoms you have. You will get a triage tier — how soon to seek care —
+    and, where it is safe to show them, the conditions worth discussing with a clinician.
+    Every statement is cited.
+  </p>
+
+  <p class="notice">
+    This tool does not diagnose, does not prescribe, and does not give doses.
+    It has not been clinically validated.
+  </p>
+
+  <p class="status">
+    Content is still being sourced. The condition list is empty in this build —
+    see <code>content/conditions/</code> and run <code>scripts/validate_content.py</code>.
+  </p>
+</section>
+{% endblock %}

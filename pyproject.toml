@@ -1,0 +1,18 @@
+[project]
+name = "healthcareai-v2"
+version = "0.1.0"
+description = "Symptom triage and patient education for a defined condition set, with a cited source on every clinical claim."
+requires-python = ">=3.11"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+# B008: FastAPI dependency injection is a call in a default argument by design.
+ignore = ["E501", "B008"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

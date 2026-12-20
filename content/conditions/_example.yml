@@ -1,0 +1,39 @@
+# TEMPLATE — not loaded, not validated, not published.
+# The leading underscore keeps this file out of the content loader.
+# Copy it to <slug>.yml to start a real condition.
+#
+# Rules this file is designed to teach:
+#   - every symptom link and every content block carries a source
+#   - a red flag carries the protocol reference it derives from
+#   - status starts at draft and only a reviewer moves it to published
+#   - no dose, strength, frequency or duration of any medicine, ever
+
+slug: example-condition
+name: Example condition
+icd10: "X00"
+body_system: example
+status: draft
+last_reviewed_on: null
+
+symptoms:
+  - term: example symptom one
+    weight: 0.8
+    source: src-example
+
+red_flags:
+  - term: example red flag
+    age_band: any
+    min_duration_days: 0
+    tier: emergency
+    protocol_ref: "EXAMPLE-PROTOCOL-1.1"
+    source: src-example
+
+content:
+  - kind: diet
+    body: "One sourced statement, written for a patient, not a clinician."
+    source: src-example
+    status: draft
+  - kind: specialist
+    body: "Which specialist to consult."
+    source: src-example
+    status: draft
