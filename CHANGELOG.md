@@ -12,9 +12,15 @@ change landed on `main`.
 - **Language ordering: English first.** Content authored and published in English; Kannada
   deferred to a post-Phase 5 item rather than cancelled. `docs/adr/ADR-0003`.
 
+### Added
+- **The first fully sourced condition.** Type 2 Diabetes Mellitus, built against two ICMR
+  references opened and read: the 2022 Standard Treatment Workflow and the 2018 management
+  guidelines. Six content blocks now rest on verified sources; coverage moved from 0% to 1%.
+  `docs/10-worked-example.md` records the procedure, what is deliberately missing, and what it
+  cost.
+
 ### Planned
 - The 25-condition scope decision (`docs/07-system-lock.md` §5.1) — deferred by the author
-- First fully sourced condition, as the worked example for the rest
 
 ---
 

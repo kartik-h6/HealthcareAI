@@ -1,75 +1,94 @@
-# Imported from the earlier project's dataset. No source was recorded there,
-# so every claim below points at a placeholder. Do not publish until each
-# statement is checked against a real reference in content/sources.yml.
-# Symptom weights are prevalence in that project's generated training set.
+# Worked example — the first condition sourced against real references.
+#
+# Everything here is deliberately thin. Each block says only what the cited
+# document says, and nothing more. Compare with v0's version of this condition,
+# which was longer, more confident, and cited nothing.
+#
+# status stays draft: sourced is not the same as reviewed. A reviewer has to
+# sign this off before it publishes, and that is the point of the workflow.
+#
+# Still unsourced, and therefore absent:
+#   - red flags (needs the Diabetic Ketoacidosis STW, not yet read)
+#   - severity (no reference found that states it plainly)
+#   - specific food lists (needs a dietary guideline, not yet obtained)
+
 slug: diabetes-mellitus
-name: Diabetes Mellitus
-icd10: null
-body_system: unclassified
+name: Type 2 Diabetes Mellitus
+icd10: "E11"
+body_system: endocrine
 status: draft
 last_reviewed_on: null
+
+# The symptom terms are corroborated by icmr-stw-t2dm-2022 (osmotic symptoms,
+# weight loss, blurred vision, non-healing wounds, paraesthesia, recurrent
+# infections). The WEIGHTS are not — they are prevalence in v0's generated
+# training set, so they point at the placeholder. Replacing them is a Phase 3
+# task; see docs/03-references.md.
 symptoms:
-- term: polyphagia
-  weight: 0.96
-  source: src-v0-unsourced
-- term: polyuria
-  weight: 0.96
-  source: src-v0-unsourced
-- term: polydipsia
-  weight: 0.95
-  source: src-v0-unsourced
-- term: dry skin
-  weight: 0.77
-  source: src-v0-unsourced
-- term: blurred vision
-  weight: 0.76
-  source: src-v0-unsourced
-- term: excessive thirst
-  weight: 0.75
-  source: src-v0-unsourced
-- term: excessive hunger
-  weight: 0.75
-  source: src-v0-unsourced
-- term: fatigue
-  weight: 0.74
-  source: src-v0-unsourced
-- term: frequent urination
-  weight: 0.74
-  source: src-v0-unsourced
-- term: weight loss
-  weight: 0.73
-  source: src-v0-unsourced
+  - {term: polyuria, weight: 0.96, source: src-v0-unsourced}
+  - {term: polydipsia, weight: 0.95, source: src-v0-unsourced}
+  - {term: polyphagia, weight: 0.96, source: src-v0-unsourced}
+  - {term: weight loss, weight: 0.73, source: src-v0-unsourced}
+  - {term: blurred vision, weight: 0.76, source: src-v0-unsourced}
+  - {term: fatigue, weight: 0.74, source: src-v0-unsourced}
+  - {term: dry skin, weight: 0.77, source: src-v0-unsourced}
+  - {term: excessive thirst, weight: 0.75, source: src-v0-unsourced}
+  - {term: excessive hunger, weight: 0.75, source: src-v0-unsourced}
+  - {term: frequent urination, weight: 0.74, source: src-v0-unsourced}
+
 red_flags: []
+
 content:
-- kind: diet
-  body: 'Recommended: Non-starchy vegetables; whole grains; legumes; lean protein; nuts; controlled portions
-    of fruit; water. Avoid: Sugary drinks; sweets; refined carbohydrates; excessive fried foods; highly
-    processed foods.'
-  source: src-v0-unsourced
-  status: draft
-- kind: activity
-  body: 'Activity: Brisk walking; cycling; swimming; strength training; stretching. Suggested duration:
-    30-45 minutes, 5 days/week.'
-  source: src-v0-unsourced
-  status: draft
-- kind: medicine
-  body: 'Medicine: Metformin; insulin; other glucose-lowering medicines as prescribed. Type: Prescription.'
-  source: src-v0-unsourced
-  status: draft
-- kind: specialist
-  body: 'Specialist to consult: Endocrinologist.'
-  source: src-v0-unsourced
-  status: draft
-- kind: tests
-  body: 'Investigations usually ordered: Fasting Blood Glucose; HbA1c; Oral Glucose Tolerance Test; Random
-    Blood Glucose; Urine Glucose.'
-  source: src-v0-unsourced
-  status: draft
-- kind: severity
-  body: 'Typical severity: Moderate; may become serious if poorly controlled.'
-  source: src-v0-unsourced
-  status: draft
-- kind: prevention
-  body: Maintain a healthy weight; Exercise regularly; Limit excess sugar and refined carbohydrates.
-  source: src-v0-unsourced
-  status: draft
+  - kind: diet
+    body: >-
+      Changing what you eat is the first line of treatment, not an addition to it, and it is
+      usually started alongside medicine rather than after it. Guidance on healthy dietary
+      practice, taken together with regular physical activity, is what the national guidance
+      recommends first. Ask for a diet plan that fits the food you actually eat and can afford —
+      a plan you cannot follow is not a plan.
+    source: icmr-t2dm-guidelines-2018
+    status: draft
+
+  - kind: activity
+    body: >-
+      Regular physical activity is part of first-line management, alongside diet, from the day
+      the diagnosis is made. It is not something to add once the medicine stops working.
+    source: icmr-t2dm-guidelines-2018
+    status: draft
+
+  - kind: medicine
+    body: >-
+      Metformin is the usual first medicine for most people. If control is not adequate, a
+      second medicine from a different group is added, and insulin is used when control remains
+      poor. All of these are prescription medicines: the choice and the amount are decided by
+      your doctor, and this page does not give doses.
+    source: icmr-stw-t2dm-2022
+    status: draft
+
+  - kind: tests
+    body: >-
+      Expect blood tests for average sugar control, kidney function and potassium, a fasting
+      lipid profile, a urine test for protein, liver enzymes, and an ECG. Further tests are
+      added if something specific is found. Some of these are best done after sugar control has
+      settled.
+    source: icmr-stw-t2dm-2022
+    status: draft
+
+  - kind: specialist
+    body: >-
+      Your usual care can be at a general clinic. A specialist is involved when a specific
+      problem appears: an endocrinologist if sugar stays uncontrolled, an eye specialist at the
+      first assessment and then yearly, a kidney specialist if kidney function changes, and a
+      heart specialist if heart disease is found.
+    source: icmr-stw-t2dm-2022
+    status: draft
+
+  - kind: prevention
+    body: >-
+      Screening is recommended for everyone from about thirty years of age, and earlier for
+      anyone with a first-degree relative who has diabetes, who is overweight, who has high
+      blood pressure or abnormal lipids, who is physically inactive, who has had diabetes in
+      pregnancy, or who has polycystic ovary syndrome. If a test is normal, it is repeated after
+      a few years; if it shows pre-diabetes, it is repeated yearly.
+    source: icmr-t2dm-guidelines-2018
+    status: draft

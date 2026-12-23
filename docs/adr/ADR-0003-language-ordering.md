@@ -55,7 +55,10 @@ are achievable in the time available.
 **What it commits us to.** The deferred Kannada rendering is a real debt, not a cancelled
 feature. It should appear in `05-plan.md` as a Phase 5+ item rather than disappearing.
 
-**The question this raises, recorded rather than buried:** if the intended workflow ever
-becomes "student generates the explanation and hands it to the patient", English-only output
-stops being adequate and this ADR needs superseding. If the workflow is "the student reads
-the output and counsels in the patient's language themselves", it does not.
+**The question this raised has been answered (2026-12-23).** The workflow is: the student
+reads the output and counsels the patient in the patient's own language, verbally. The output
+is not shown to the patient. English-only is therefore adequate for v1 on its own terms, not
+merely adequate for now.
+
+The ADR still needs superseding if that workflow changes — if the output is ever put in front
+of a patient, the language debt becomes a live defect rather than a deferred option.

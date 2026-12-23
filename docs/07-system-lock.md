@@ -102,7 +102,8 @@ Neither is a coding decision. Both are recorded, not guessed.
 
 ### 5.1 The 25 conditions
 
-**Owner: KARTIK H. Blocks Phase 1.**
+**Owner: KARTIK H. Deferred by the author on 2026-12-23.** Does not block Phase 1: one
+condition has been sourced end to end as the worked example — see `10-worked-example.md`.
 
 A finding from this review, and the reason no shortlist is proposed: **the imported set is
 structurally uniform.** All 100 conditions carry exactly the same seven content blocks and

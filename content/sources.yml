@@ -1,17 +1,39 @@
 # Source registry. Every claim in content/conditions/*.yml points at one of these.
 #
-# The single entry below is a placeholder: the earlier project recorded no
-# references, so nothing imported from it can be published. Add real references
-# here (ICMR STG, WHO, national programme guidance, BNF / IP) and repoint claims
-# at them one at a time. The validator blocks a published claim on a placeholder.
+# Required per source: id, title, publisher, year.
+# Set placeholder: true while the real reference has not been entered.
+# The validator blocks a placeholder source from backing a PUBLISHED claim.
+#
+# Record the edition and year of the copy actually consulted. Do not cite from
+# memory or from a search-result snippet.
 
 sources:
-- id: src-v0-unsourced
-  title: Unverified — imported from the earlier project's dataset
-  publisher: No source recorded
-  edition: null
-  year: 2026
-  url: null
-  accessed_on: null
-  superseded: false
-  placeholder: true
+  - id: src-v0-unsourced
+    title: "Unverified — imported from v0's dataset"
+    publisher: "No source recorded"
+    edition: null
+    year: 2026
+    url: null
+    accessed_on: null
+    superseded: false
+    placeholder: true
+
+  - id: icmr-stw-t2dm-2022
+    title: "Standard Treatment Workflow (STW) — Diabetes Mellitus Type 2"
+    publisher: "Indian Council of Medical Research (ICMR)"
+    edition: "July 2022"
+    year: 2022
+    url: "https://www.icmr.gov.in/icmrobject/uploads/STWs/1726567245_diabetes_mellitus_type_2.pdf"
+    accessed_on: 2026-12-23
+    superseded: false
+    placeholder: false
+
+  - id: icmr-t2dm-guidelines-2018
+    title: "ICMR Guidelines for Management of Type 2 Diabetes"
+    publisher: "Indian Council of Medical Research (ICMR)"
+    edition: null
+    year: 2018
+    url: "https://www.icmr.gov.in/icmrobject/custom_data/pdf/resource-guidelines/ICMR_GuidelinesType2diabetes2018_0.pdf"
+    accessed_on: 2026-12-23
+    superseded: false
+    placeholder: false

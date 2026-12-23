@@ -24,6 +24,7 @@ An educational and research tool for the Department of Pharmacy Practice, M.Phar
 | [`docs/07-system-lock.md`](docs/07-system-lock.md) | **The locked system** — what is frozen, what is settled, what is still open |
 | [`docs/08-ai-usage-disclosure.md`](docs/08-ai-usage-disclosure.md) | How this project is built, stated plainly |
 | [`docs/09-labelling.md`](docs/09-labelling.md) | The exact wording a user must see |
+| [`docs/10-worked-example.md`](docs/10-worked-example.md) | One condition sourced end to end: the procedure, the gaps, and what it cost |
 | [`docs/adr/`](docs/adr/) | ADR-0001 clinical scope; ADR-0002 ranking without a classifier |
 
 ---
@@ -163,19 +164,24 @@ tests/                 engine, retrieval, refusal, and the gate itself
 | Phase | State |
 |---|---|
 | 0 · Foundations — repo, config, CI, citation gate, triage and retrieval engines | **done** |
-| 1 · Content — schema, source registry, 25 conditions sourced end to end | **100 drafts imported, 0 sourced** |
+| 1 · Content — schema, source registry, 25 conditions sourced end to end | **100 drafts imported; 1 sourced as the worked example** |
 | 2 · Triage — rule table populated from a published protocol, 50-vignette suite | engine ready, rules pending |
 | 3 · Retrieval — recall@3 on 100 labelled vignettes | engine ready, evaluation pending |
 | 4 · Interface — intake form, result page, PDF export, accessibility, second language | index page only |
 | 5 · Governance — review queue, audit log, DPDP data note, safety case | labelling, AI disclosure, security policy, contributing and ADRs written; review queue and data note pending |
 | 6 · Write-up — evaluation report | — |
 
-**The content is imported but unsourced.** The earlier project's clinical CSVs were
-converted into 100 draft condition files by `scripts/import_v0_content.py`. That project
-recorded no reference for any statement it made, so every imported claim points at a
-single placeholder entry in `content/sources.yml`, and the validator reports **0% verified
-coverage**. Nothing imported is publishable. The path from 100 unsourced drafts to 25
-sourced, reviewed conditions is described in [docs/06-content-import.md](docs/06-content-import.md).
+**The content is imported but mostly unsourced.** v0's clinical CSVs were converted into 100
+draft condition files by `scripts/import_v0_content.py`. v0 recorded no reference for any
+statement it made, so every imported claim points at a single placeholder entry in
+`content/sources.yml`, and the validator reports **1% verified coverage** — six blocks out of
+699, all of them in one condition.
+
+That one condition is the worked example: Type 2 Diabetes Mellitus, built against two ICMR
+references opened and read. It is deliberately thinner than v0's version of the same
+condition, because it says only what the sources say.
+[docs/10-worked-example.md](docs/10-worked-example.md) records the procedure and what it cost.
+Nothing here is publishable until a reviewer signs it off.
 
 ---
 
