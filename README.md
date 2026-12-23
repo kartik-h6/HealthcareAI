@@ -21,6 +21,10 @@ An educational and research tool for the Department of Pharmacy Practice, M.Phar
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) | Decision / Why / Rejected / Source |
 | [`docs/05-plan.md`](docs/05-plan.md) | The v0 audit, milestones, evaluation targets, risks, and the two open decisions |
 | [`docs/06-content-import.md`](docs/06-content-import.md) | What came across from v0, what did not, and the path to 25 published conditions |
+| [`docs/07-system-lock.md`](docs/07-system-lock.md) | **The locked system** — what is frozen, what is settled, what is still open |
+| [`docs/08-ai-usage-disclosure.md`](docs/08-ai-usage-disclosure.md) | How this project is built, stated plainly |
+| [`docs/09-labelling.md`](docs/09-labelling.md) | The exact wording a user must see |
+| [`docs/adr/`](docs/adr/) | ADR-0001 clinical scope; ADR-0002 ranking without a classifier |
 
 ---
 
@@ -147,8 +151,8 @@ scripts/
   validate_content.py  the CI gate
   import_v0_content.py one-time import of the v0 CSVs
   seed.py              content → database
-docs/                  00 PRD, 01 tech stack, 02 guidelines, 03 references,
-                       04 glossary, 05 plan, 06 content import, DECISIONS
+docs/                  00 PRD … 09 labelling, DECISIONS, adr/
+CHANGELOG.md  SECURITY.md  CONTRIBUTING.md  LICENSE  README.md
 tests/                 engine, retrieval, refusal, and the gate itself
 ```
 
@@ -163,7 +167,7 @@ tests/                 engine, retrieval, refusal, and the gate itself
 | 2 · Triage — rule table populated from a published protocol, 50-vignette suite | engine ready, rules pending |
 | 3 · Retrieval — recall@3 on 100 labelled vignettes | engine ready, evaluation pending |
 | 4 · Interface — intake form, result page, PDF export, accessibility, second language | index page only |
-| 5 · Governance — review queue, audit log, DPDP data note, safety case | models ready |
+| 5 · Governance — review queue, audit log, DPDP data note, safety case | labelling, AI disclosure, security policy, contributing and ADRs written; review queue and data note pending |
 | 6 · Write-up — evaluation report | — |
 
 **The content is imported but unsourced.** The earlier project's clinical CSVs were

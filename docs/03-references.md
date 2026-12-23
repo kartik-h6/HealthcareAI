@@ -72,3 +72,30 @@ symptom-prevalence table in a real reference, and replacing them is a Phase 3 ta
 - Superseded editions stay in the registry with `superseded: true`, so the history of a
   claim is visible. They cannot back a published claim.
 - Every source has an `accessed_on` date, so a reviewer knows how stale it is.
+
+---
+
+## Rejected sources, and why
+
+The counterpart of the evidence shelf: what was considered and set aside, so the decision is
+visible rather than assumed.
+
+| Source type | Verdict | Reason |
+|---|---|---|
+| **v0's sixteen clinical CSVs** | Rejected as evidence | No reference recorded for any statement. Usable as a content queue, never as a citation. Every claim imported from them points at `src-v0-unsourced` |
+| **v0's generated training data** | Rejected as evidence | Produced by `ml/dataset_generator.py` at seed 42. Symptom weights derived from it describe the generator. Scaffolding only |
+| **AI-generated clinical summaries** | Rejected | A model cannot attach a citation to a sentence it composed. Every clinical statement must trace to a document a person opened and read |
+| **Textbook prose paraphrased from memory** | Rejected | Not checkable. If a reference cannot be named with edition and year, the claim does not exist |
+| **Web symptom-checker output** (Mayo, WebMD, Healthline and similar) | Rejected | Not primary sources, no stable edition, and several are commercial products whose clinical basis is not published |
+| **Wikipedia and general encyclopaedias** | Rejected as a citation | May be used to find a primary source; never cited itself |
+| **Package inserts alone** | Not sufficient alone | Useful for cautions and interactions, but they describe a product, not a care pathway. Pair with a treatment guideline |
+| **Guidance for other health systems** (NICE, USPSTF) | Deferred, not rejected | High quality, but the referral thresholds and first-line choices differ from Indian practice. Use only where no Indian equivalent exists, and say so in `DECISIONS.md` |
+
+### The test for a new source
+
+1. Can it be named with publisher, edition and year?
+2. Does it say the specific thing being claimed, on a page that can be pointed at?
+3. Is it appropriate for an Indian deployment, or is the divergence recorded?
+4. Would a pharmacy academic accept it without asking for a better one?
+
+Four yeses, or it does not enter the registry.
