@@ -113,6 +113,18 @@ public URL advising patients does not. The default is a reminder, not a control.
 **Rejected.** A public demo deployment.
 **Source.** `app/config.py`, `docs/01-tech-stack.md`.
 
+### English first, Kannada deferred
+
+**Decision.** Content is authored, reviewed and published in English. A Kannada rendering is
+a post-Phase 5 item, not a cancelled feature.
+**Why.** v1's operators are M.Pharm students and faculty, who read English. The patient is the
+subject of the content, not the operator. Single-language review is what makes 25 conditions
+achievable in the time available.
+**Rejected.** Kannada first, which would slow authoring and need a Kannada reviewer per
+condition for users who do not need it; simultaneous authoring, at roughly double the review
+cost; and unreviewed machine translation, which is worse than English a student understands.
+**Source.** `docs/adr/ADR-0003-language-ordering.md`.
+
 ## Content
 
 ### Import as drafts, never as published

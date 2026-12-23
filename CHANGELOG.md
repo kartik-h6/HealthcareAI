@@ -8,9 +8,12 @@ change landed on `main`.
 
 ## [Unreleased]
 
+### Decided
+- **Language ordering: English first.** Content authored and published in English; Kannada
+  deferred to a post-Phase 5 item rather than cancelled. `docs/adr/ADR-0003`.
+
 ### Planned
-- The 25-condition scope decision (`docs/07-system-lock.md` §5.1)
-- Language ordering decision (§5.2)
+- The 25-condition scope decision (`docs/07-system-lock.md` §5.1) — deferred by the author
 - First fully sourced condition, as the worked example for the rest
 
 ---

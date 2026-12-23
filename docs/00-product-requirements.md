@@ -39,6 +39,11 @@ v1 is an **internal departmental tool**, not a public service. The users are:
 The patient is the **subject** of the content, not the operator of the product. That
 distinction is what keeps v1 out of medical-device territory — see `02-guidelines.md`.
 
+It also settles the working language: the operators read English, so v1 is authored and
+shipped in English, with a Kannada rendering deferred rather than cancelled
+(`adr/ADR-0003-language-ordering.md`). The comprehension gap remains the subject matter; it
+is not yet a language feature.
+
 ## Problem statement
 
 A pharmacy student asked to explain a condition to a patient has no structured way to do

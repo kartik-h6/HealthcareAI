@@ -72,6 +72,16 @@ something showable, so stopping early still leaves a finished thing.
 **Phase 0 is complete.** Phases 1–2 are the critical path: content sourcing is slower than
 code, and the triage rules cannot be written without a protocol.
 
+### Deferred past v1
+
+Real items, recorded so they do not quietly disappear:
+
+| Item | Why deferred | Cost of the debt |
+|---|---|---|
+| **Kannada rendering** | English-first decided in `adr/ADR-0003`; operators are HCPs who read English | The language half of the comprehension gap stays open. A student handing output to a Kannada-speaking patient still translates on the spot |
+| **Alembic migrations** | `create_all` is adequate until the schema stabilises | The first schema change after real data exists will need a manual migration |
+| **Vignette set as a maintained artefact** | Needs 50 triage and 100 retrieval vignettes written by hand | Without it, the evaluation table is a plan rather than a measurement |
+
 ---
 
 ## 4. Evaluation
@@ -139,9 +149,13 @@ Fill in and commit. The list is the scope; nothing outside it is published.
 | … | | | | |
 | 25 | | | | |
 
-### OPEN DECISION 2 — language ordering
+### DECISION 2 — language ordering — RESOLVED
 
-**Status:** not decided. **Blocks:** Phase 4. **Decides:** content authoring and UI.
+**Decided 2026-12-23: English first.** Content authored and published in English; Kannada
+deferred to a post-Phase 5 item, not cancelled. Full reasoning in
+`adr/ADR-0003-language-ordering.md`.
+
+The options below are kept as the record of what was weighed.
 
 The comprehension gap is partly a language gap, so this is a product decision rather than a
 localisation chore. Three options, with what each costs:

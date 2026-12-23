@@ -115,10 +115,15 @@ Indian primary-care burden, an accessible citable reference, chronic-first, at l
 conditions with a genuinely life-saving red flag, and nothing that needs dosing to be
 useful.
 
-### 5.2 Language ordering
+### 5.2 Language ordering — RESOLVED 2026-12-23
 
-**Owner: KARTIK H. Blocks Phase 4.** English first, Kannada first, or simultaneous, with
-the cost of each laid out in `05-plan.md` §6. Whichever is chosen becomes an ADR.
+**Decided: English first.** Content authored, reviewed and published in English; Kannada
+deferred to a later phase, not cancelled. Reasoning and the rejected alternatives in
+`adr/ADR-0003-language-ordering.md`.
+
+The deferred Kannada rendering is a real debt and appears in `05-plan.md` as a post-Phase 5
+item. The bilingual font stack is already in the design tokens, so it is an addition rather
+than a rebuild.
 
 ---
 
@@ -151,7 +156,12 @@ the cost of each laid out in `05-plan.md` §6. Whichever is chosen becomes an AD
 
 - Close PR #17 (a file named "Reference", one line, no description) and PR #6 (superseded
   by the author's own PR #1) on the review layer, so the record reads as resolved.
-- Make `kartik-h6/Healthcare-AI` private. Still public, still showing v0's history.
+- `kartik-h6/Healthcare-AI` cannot be made private: GitHub blocks a visibility change on a
+  fork. **Closed as not possible, and moot** — the fork's entire content is upstream at
+  `Jagannatha-dev/HealthcareAI`, which is public. Nothing is hidden by making the fork
+  private and nothing is exposed by leaving it public. Archiving it is the only remaining
+  option if it should stop looking active; deleting it would close the three open pull
+  requests, which are the contribution record.
 - Portfolio: add a card when there are published conditions. The pattern is
   `<p class="card__meta">Domain · Status</p>` then `<h3>`, in `projects.html`.
 
