@@ -13,13 +13,14 @@ An educational and research tool for the Department of Pharmacy Practice, M.Phar
 
 | | |
 |---|---|
-| [`docs/00_PRD.md`](docs/00_PRD.md) | The product requirements: the question, the gap, the user, the refusals, the success criteria |
-| [`docs/01_TECH-STACK.md`](docs/01_TECH-STACK.md) | What it is built with, what was rejected and why |
-| [`docs/02_GUIDELINES.md`](docs/02_GUIDELINES.md) | Engineering, content, clinical-safety and honesty rules |
-| [`docs/03_REFERENCES.md`](docs/03_REFERENCES.md) | The evidence hierarchy and how a claim gets a source |
-| [`docs/04_GLOSSARY.md`](docs/04_GLOSSARY.md) | One system, one set of words |
+| [`docs/00-product-requirements.md`](docs/00-product-requirements.md) | The product requirements: the question, the gap, the user, the refusals, the success criteria |
+| [`docs/01-tech-stack.md`](docs/01-tech-stack.md) | What it is built with, what was rejected and why |
+| [`docs/02-guidelines.md`](docs/02-guidelines.md) | Engineering, content, clinical-safety and honesty rules |
+| [`docs/03-references.md`](docs/03-references.md) | The evidence hierarchy and how a claim gets a source |
+| [`docs/04-glossary.md`](docs/04-glossary.md) | One system, one set of words |
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) | Decision / Why / Rejected / Source |
-| [`docs/CONTENT-IMPORT.md`](docs/CONTENT-IMPORT.md) | What came across from v0, what did not, and the path to 25 published conditions |
+| [`docs/05-plan.md`](docs/05-plan.md) | The v0 audit, milestones, evaluation targets, risks, and the two open decisions |
+| [`docs/06-content-import.md`](docs/06-content-import.md) | What came across from v0, what did not, and the path to 25 published conditions |
 
 ---
 
@@ -31,7 +32,7 @@ Three things sit behind this repository, and the difference between them matters
 |---|---|---|
 | **v0** | `Jagannatha-dev/HealthcareAI` — the original skeleton: Flask, an Oracle backend, a RandomForest symptom classifier over generated data, sixteen content CSVs | Never deployed. Kept as the reference for what not to do |
 | **Review layer** | `kartik-h6/Healthcare-AI` — my fork of v0, where I raised 11 issues and 6 pull requests against it | Not a product version. A record of review and documentation |
-| **v1** | This repository — built from scratch against the PRD in `docs/00_PRD.md` | In development |
+| **v1** | This repository — built from scratch against the PRD in `docs/00-product-requirements.md` | In development |
 
 v0 predicted a disease from a list of symptoms using a RandomForest trained on 48,000
 generated rows, and reported the resulting accuracy. That accuracy measured the
@@ -147,7 +148,7 @@ scripts/
   import_v0_content.py one-time import of the v0 CSVs
   seed.py              content → database
 docs/                  00 PRD, 01 tech stack, 02 guidelines, 03 references,
-                       04 glossary, DECISIONS, CONTENT-IMPORT
+                       04 glossary, 05 plan, 06 content import, DECISIONS
 tests/                 engine, retrieval, refusal, and the gate itself
 ```
 
@@ -170,7 +171,7 @@ converted into 100 draft condition files by `scripts/import_v0_content.py`. That
 recorded no reference for any statement it made, so every imported claim points at a
 single placeholder entry in `content/sources.yml`, and the validator reports **0% verified
 coverage**. Nothing imported is publishable. The path from 100 unsourced drafts to 25
-sourced, reviewed conditions is described in [docs/CONTENT-IMPORT.md](docs/CONTENT-IMPORT.md).
+sourced, reviewed conditions is described in [docs/06-content-import.md](docs/06-content-import.md).
 
 ---
 

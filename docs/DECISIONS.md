@@ -18,7 +18,7 @@ This repository is v1.
 release it never had, and would make this repository v2 — a number that implies an
 increment rather than a rebuild.
 **Rejected.** Numbering the rebuild v2, which is what the first draft of the plan did.
-**Source.** `README.md`, `docs/00_PRD.md`.
+**Source.** `README.md`, `docs/00-product-requirements.md`.
 
 ## Product
 
@@ -37,7 +37,7 @@ narrowest useful output, and the one a pharmacist is qualified to reason about.
 **Why.** Breadth is what makes a student project look like a dataset; depth is what makes it
 look like a product. A condition is either sourced and reviewed or it is not published.
 **Rejected.** Importing all 100 as published content, which would have rebuilt v0's shape.
-**Source.** `docs/00_PRD.md`, `docs/CONTENT-IMPORT.md`.
+**Source.** `docs/00-product-requirements.md`, `docs/06-content-import.md`.
 
 ### The claim has to be the right one
 
@@ -84,7 +84,7 @@ computed from verified, non-placeholder sources only.
 sentence is the exact thing this project exists to avoid.
 **Rejected.** An "AI chatbot" over the content. v0 had one; it was regex matching over CSVs
 with no model involved, presented as AI.
-**Source.** `docs/01_TECH-STACK.md`.
+**Source.** `docs/01-tech-stack.md`.
 
 ## Safety
 
@@ -111,7 +111,7 @@ defensible for them.
 **Why.** A departmental teaching tool carries little regulatory weight; the same code on a
 public URL advising patients does not. The default is a reminder, not a control.
 **Rejected.** A public demo deployment.
-**Source.** `app/config.py`, `docs/01_TECH-STACK.md`.
+**Source.** `app/config.py`, `docs/01-tech-stack.md`.
 
 ## Content
 
@@ -122,4 +122,4 @@ public URL advising patients does not. The default is a reminder, not a control.
 have manufactured a citation trail that does not exist.
 **Rejected.** Importing with a plausible-looking reference list, or importing only the
 fields that happened to look sourced.
-**Source.** `scripts/import_v0_content.py`, `docs/CONTENT-IMPORT.md`.
+**Source.** `scripts/import_v0_content.py`, `docs/06-content-import.md`.

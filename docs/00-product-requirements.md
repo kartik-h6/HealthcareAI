@@ -37,7 +37,7 @@ v1 is an **internal departmental tool**, not a public service. The users are:
 | The project author | A defensible build: every clinical statement traceable, every refusal explicit |
 
 The patient is the **subject** of the content, not the operator of the product. That
-distinction is what keeps v1 out of medical-device territory — see `02_GUIDELINES.md`.
+distinction is what keeps v1 out of medical-device territory — see `02-guidelines.md`.
 
 ## Problem statement
 
@@ -94,7 +94,7 @@ Measured, not asserted. Full method in the repository README.
 
 - **Regulatory.** In India, software claiming to diagnose or treat is a medical device
   under CDSCO. v1 claims neither and must behave consistently with that claim. See
-  `02_GUIDELINES.md`.
+  `02-guidelines.md`.
 - **Data protection.** DPDP Act 2023. No identity stored next to symptoms. Anonymous
   sessions only.
 - **Honesty.** Every imported statement from v0 is unsourced and marked as such. Nothing
@@ -112,8 +112,8 @@ Measured, not asserted. Full method in the repository README.
 
 ## Related documents
 
-- `01_TECH-STACK.md` — what it is built with, and what was rejected
-- `02_GUIDELINES.md` — engineering and clinical rules
-- `03_REFERENCES.md` — the evidence hierarchy and the citation rule
-- `04_GLOSSARY.md` — one system, one set of words
+- `01-tech-stack.md` — what it is built with, and what was rejected
+- `02-guidelines.md` — engineering and clinical rules
+- `03-references.md` — the evidence hierarchy and the citation rule
+- `04-glossary.md` — one system, one set of words
 - `DECISIONS.md` — why each significant choice was made

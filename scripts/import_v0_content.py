@@ -50,7 +50,7 @@ BLOCK_MAP = {
 #   symptom_description              -> a glossary, not condition content
 #   symptom_precaution               -> duplicates disease_prevention
 #   emergency_level                  -> belongs in the triage rule table, which needs
-#                                       a real protocol_ref; see docs/CONTENT-IMPORT.md
+#                                       a real protocol_ref; see docs/06-content-import.md
 
 LABELS = {
     "Recommended": "Recommended",
