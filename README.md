@@ -160,9 +160,11 @@ condition against a real reference.
 
 ---
 
-## Attribution
+## Prior work
 
-v2 is a ground-up rebuild of an earlier team project. See [ATTRIBUTION.md](ATTRIBUTION.md).
+An earlier team project I reviewed and contributed documentation to — 11 issues raised,
+6 pull requests, 2 merged. v2 is a ground-up rewrite: no code or content carried over.
+The content taxonomy follows that project's schema.
 
 ## License
 
