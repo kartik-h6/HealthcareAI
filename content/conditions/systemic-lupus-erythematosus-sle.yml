@@ -11,56 +11,56 @@ last_reviewed_on: null
 symptoms:
 - term: skin rash
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: joint pain
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: hair loss
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: mouth ulcers
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle pain
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; fish; legumes; nuts; calcium-rich foods; healthy
     fats. Avoid: Excess sodium; highly processed foods; excessive alcohol; excessive saturated fat.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; swimming; cycling; stretching; low-impact strength training. Suggested duration:
     20-30 minutes, 3-5 days/week; reduce activity during severe flares.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Hydroxychloroquine; corticosteroids; immunosuppressive or biologic medicines depending
     on organ involvement. Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Rheumatologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: ANA; Anti-dsDNA; Anti-Smith Antibody; Complement C3/C4; Complete
     Blood Count; Urinalysis; Kidney Function Tests; ESR/CRP.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; severity depends on organ involvement.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Avoid excessive sun exposure; Do not smoke; Attend regular medical follow-ups.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -11,60 +11,60 @@ last_reviewed_on: null
 symptoms:
 - term: night sweats
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent cough
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: coughing blood
   weight: 0.79
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: chest pain
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weight loss
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Eggs; milk or yogurt; lean meat; fish; legumes; nuts; fruits; vegetables; whole
     grains. Avoid: Alcohol; smoking; highly processed foods; inadequate nutrition.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Gentle walking; light stretching; breathing exercises; gradual strengthening. Suggested
     duration: 15-30 minutes, as tolerated during recovery.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Combination anti-tuberculosis medicines prescribed according to the treatment regimen.
     Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Pulmonologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Sputum AFB Smear; GeneXpert/NAAT; TB Culture; Chest X-ray; Tuberculin
     Skin Test; IGRA.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; requires proper treatment and follow-up.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain good ventilation; Avoid prolonged exposure to untreated active TB; Complete preventive
     or treatment therapy when prescribed.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

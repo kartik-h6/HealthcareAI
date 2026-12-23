@@ -11,54 +11,54 @@ last_reviewed_on: null
 symptoms:
 - term: ear pain
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: hearing loss
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dizziness
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Fruits; vegetables; whole grains; lean protein; dairy or suitable alternatives;
     adequate fluids. Avoid: Highly processed foods; excessive sugary foods; excessive alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; gentle stretching; light mobility exercises. Suggested duration: 10-20 minutes,
     as tolerated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Pain-relief medicines; antibiotics in selected bacterial cases; other treatment based
     on age and severity. Type: Prescription/OTC.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: ENT Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count when severe; CRP when indicated; Ear Discharge
     Culture when required.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; complications are uncommon but possible.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain good hand hygiene; Avoid exposure to tobacco smoke; Keep recommended vaccinations up
     to date.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

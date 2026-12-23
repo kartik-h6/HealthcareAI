@@ -11,58 +11,58 @@ last_reviewed_on: null
 symptoms:
 - term: upper abdominal pain
   weight: 0.97
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal tenderness
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: bloating
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: vomiting
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: indigestion
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: heartburn
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Oatmeal; rice; bananas; cooked vegetables; lean protein; small frequent meals. Avoid:
     Alcohol; smoking; excessive spicy foods; very fatty foods; unnecessary NSAID use.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; gentle yoga; stretching; light breathing exercises. Suggested duration: 20-30
     minutes, most days.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Acid-reducing medicines; treatment for H. pylori when confirmed. Type: Prescription/OTC.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Gastroenterologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: H. pylori Test; Complete Blood Count; Stool Occult Blood Test;
     Upper GI Endoscopy when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; severe bleeding is possible.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Avoid unnecessary NSAID use; Limit alcohol; Avoid foods that trigger symptoms.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

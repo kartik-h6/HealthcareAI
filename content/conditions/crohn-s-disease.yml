@@ -11,60 +11,60 @@ last_reviewed_on: null
 symptoms:
 - term: diarrhea
   weight: 0.97
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal pain
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: stomach cramps
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weight loss
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: bloody diarrhea
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: joint pain
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Adequate protein; tolerated fruits and vegetables; whole grains when tolerated;
     nutrient-dense foods; adequate fluids. Avoid: Smoking; alcohol; foods that worsen individual symptoms;
     highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; swimming; cycling; gentle yoga; light strength training. Suggested duration:
     20-30 minutes, 3-5 days/week, as tolerated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Aminosalicylates in selected cases; corticosteroids; immunomodulators; biologic therapies.
     Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Gastroenterologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; CRP; ESR; Stool Calprotectin; Colonoscopy
     Biopsy; CT/MRI Enterography.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate to High; chronic inflammatory disease.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Avoid smoking; Follow medical and nutritional advice; Attend regular specialist checkups.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

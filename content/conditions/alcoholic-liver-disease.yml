@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: upper abdominal pain
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: jaundice
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: vomiting
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: liver enlargement
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: No alcohol; lean protein; vegetables; fruits; whole grains; nutrient-dense foods;
     adequate calories. Avoid: Alcohol; excessive saturated fat; highly processed foods; unnecessary supplements.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming; light strength training; stretching. Suggested duration:
     20-30 minutes, gradually increased; avoid exercise during severe acute symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Alcohol cessation support; nutritional treatment; medicines for specific complications;
     specialist management. Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Hepatologist / Gastroenterologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Liver Function Tests; AST; ALT; GGT; Bilirubin; Albumin; PT/INR;
     Complete Blood Count.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; can progress to cirrhosis and liver failure.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Avoid alcohol; Seek help for alcohol-use problems when needed; Maintain a balanced diet and regular
     medical care.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -11,56 +11,56 @@ last_reviewed_on: null
 symptoms:
 - term: nasal congestion
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: runny nose
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: watery eyes
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: red eyes
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: itching
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of smell
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Fruits; vegetables; whole grains; fish; nuts; adequate water; balanced meals. Avoid:
     Known individual food triggers; excessive alcohol; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming; yoga; stretching. Suggested duration: 20-30 minutes, most
     days.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Antihistamines; intranasal corticosteroids; saline nasal treatment; other allergy medicines.
     Type: OTC/Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: ENT Specialist / Allergist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Allergy Skin-Prick Test; Specific IgE Blood Test; Complete Blood
     Count when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; can significantly affect sleep and quality of life.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Identify and reduce exposure to allergens; Keep indoor areas clean; Avoid tobacco smoke.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

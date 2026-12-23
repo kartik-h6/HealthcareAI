@@ -11,62 +11,62 @@ last_reviewed_on: null
 symptoms:
 - term: chills
   weight: 0.97
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: high fever
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: excessive sweating
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle pain
   weight: 0.81
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: vomiting
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Water; soups; fruits; vegetables; whole grains; lean protein; adequate calories.
     Avoid: Alcohol; excessive processed foods; inadequate fluid intake.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest during acute illness; gentle walking and stretching during recovery. Suggested
     duration: 10-20 minutes initially after recovery; gradually increase.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Antimalarial medicines selected according to parasite species, resistance pattern,
     and medical evaluation. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: General Physician / Infectious Disease Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Peripheral Blood Smear; Malaria Antigen Test; Complete Blood
     Count; Liver Function Tests; Kidney Function Tests.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate to High; severe malaria can be life-threatening.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Use mosquito repellents; Sleep under insecticide-treated nets; Reduce mosquito breeding sites.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

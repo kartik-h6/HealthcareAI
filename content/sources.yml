@@ -6,7 +6,7 @@
 # at them one at a time. The validator blocks a published claim on a placeholder.
 
 sources:
-- id: src-v1-unsourced
+- id: src-v0-unsourced
   title: Unverified — imported from the earlier project's dataset
   publisher: No source recorded
   edition: null

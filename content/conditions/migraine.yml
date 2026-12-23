@@ -11,56 +11,56 @@ last_reviewed_on: null
 symptoms:
 - term: migraine
   weight: 0.98
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: blurred vision
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: light sensitivity
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dizziness
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: vomiting
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Regular meals; water; whole grains; fruits; vegetables; lean protein; nuts. Avoid:
     Individual migraine triggers; skipped meals; excessive caffeine; alcohol if it triggers attacks.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; gentle yoga; stretching; relaxation and breathing exercises. Suggested duration:
     20-30 minutes, 3-5 days/week; avoid known exercise triggers.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Migraine-specific medicines; pain relievers; preventive medicines when indicated. Type:
     Prescription/OTC.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Neurologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count when indicated; Blood Glucose when indicated;
     Thyroid Tests when indicated; Imaging only for red-flag symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Moderate; severe or frequent attacks can impair daily life.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Identify and avoid personal triggers; Maintain regular sleep; Stay adequately hydrated.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

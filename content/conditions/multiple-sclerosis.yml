@@ -11,59 +11,59 @@ last_reviewed_on: null
 symptoms:
 - term: numbness
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle weakness
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: tingling feet
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: blurred vision
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: tingling hands
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of balance
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty walking
   weight: 0.7
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; fish; legumes; nuts; healthy fats; calcium-rich
     foods. Avoid: Smoking; excessive alcohol; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; swimming; cycling; stretching; balance exercises. Suggested duration: 20-30
     minutes, 3-5 days/week, according to tolerance.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Disease-modifying therapies; corticosteroids for selected relapses; symptom-specific
     treatment. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Neurologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: MRI Brain and Spinal Cord; Cerebrospinal Fluid Analysis; Oligoclonal
     Bands; Evoked Potentials; Blood Tests to exclude other causes.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate to High; severity varies considerably.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain regular physical activity; Avoid smoking; Attend regular specialist follow-ups.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

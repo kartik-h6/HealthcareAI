@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: weight loss
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: heat intolerance
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: rapid heartbeat
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: excessive sweating
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: palpitations
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: anxiety
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.71
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Adequate calories; protein-rich foods; dairy or fortified alternatives; fruits;
     vegetables; calcium-rich foods. Avoid: Excessive caffeine; excessive iodine supplements; alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; gentle cycling; stretching; light strength training. Suggested duration: 20-30
     minutes, 3-5 days/week; adjust according to symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Antithyroid medicines; beta-blockers for symptom control; definitive treatment when
     indicated. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Endocrinologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: TSH; Free T4; T3; TSH Receptor Antibodies; Thyroid Peroxidase
     Antibodies; Thyroid Uptake Test when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate to High; thyroid storm is a medical emergency.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Attend regular thyroid checkups; Take prescribed treatment correctly; Avoid excessive iodine supplements
     unless advised.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

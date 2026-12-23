@@ -11,55 +11,55 @@ last_reviewed_on: null
 symptoms:
 - term: difficulty speaking
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty concentrating
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: insomnia
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: mood swings
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: irritability
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: anxiety
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; eggs; fish; lean protein; legumes; adequate water.
     Avoid: Highly restrictive diets without professional guidance; excessive sugary foods; highly processed
     foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; swimming; cycling; structured recreational activities; stretching. Suggested
     duration: 20-30 minutes, most days.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: No medicine treats the core features of autism; symptom-specific medicines may be prescribed
     when appropriate. Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Developmental Pediatrician / Child Psychiatrist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Genetic Testing when indicated; Chromosomal Microarray; Fragile
     X Testing when indicated; Hearing Test; Developmental Assessment.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Variable; support needs vary widely between individuals.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Support healthy pregnancy and early childhood development; Seek developmental assessment when
     concerns arise; Provide early support when developmental differences are identified.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -11,58 +11,58 @@ last_reviewed_on: null
 symptoms:
 - term: persistent fatigue
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dizziness
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: cold hands
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: shortness of breath
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weakness
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: pale stool
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Lean meat; fish; eggs; beans; lentils; leafy vegetables; fortified cereals; vitamin-C-rich
     foods. Avoid: Excessive tea or coffee with iron-rich meals; unnecessary iron supplements; highly processed
     foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; gentle cycling; stretching; light strengthening after treatment begins. Suggested
     duration: 10-30 minutes, gradually increased according to symptoms and medical advice.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Oral iron; intravenous iron when indicated; treatment of the underlying cause. Type:
     Prescription/OTC.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Hematologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; Hemoglobin; Ferritin; Serum Iron; TIBC;
     Transferrin Saturation; Peripheral Blood Smear.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Moderate; severe anemia can affect heart and organ function.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Eat iron-rich foods; Identify and treat sources of blood loss; Follow recommended screening and
     medical care.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

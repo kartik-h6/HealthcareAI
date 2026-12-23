@@ -11,62 +11,62 @@ last_reviewed_on: null
 symptoms:
 - term: high fever
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal pain
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.8
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.8
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: diarrhea
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weakness
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: constipation
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle pain
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Rice; bananas; cooked vegetables; soups; yogurt if tolerated; lean protein; adequate
     fluids. Avoid: Very spicy foods; greasy foods; alcohol; unsafe food or water.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest during acute illness; gentle walking and stretching during recovery. Suggested
     duration: 10-20 minutes initially; gradually increase.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Appropriate antibiotics when bacterial infection is confirmed or strongly suspected;
     supportive treatment. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: General Physician / Infectious Disease Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Blood Culture; Complete Blood Count; Liver Function Tests; Stool
     Culture when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate; complications can become serious.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Drink safe treated water; Maintain food hygiene; Wash hands regularly.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

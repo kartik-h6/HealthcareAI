@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: swollen lymph nodes
   weight: 0.97
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: night sweats
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: itching
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weight loss
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Lean protein; vegetables; fruits; whole grains; healthy fats; adequate calories
     and fluids. Avoid: Alcohol; highly processed foods; unsafe foods during periods of weakened immunity.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; gentle cycling; stretching; light strength training when medically cleared.
     Suggested duration: 10-30 minutes, gradually increased.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Chemotherapy; immunotherapy; targeted therapy; radiation or transplantation depending
     on type and stage. Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Hematologist / Oncologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; LDH; Lymph Node Biopsy; Flow Cytometry;
     Bone Marrow Examination when indicated; PET-CT.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High to Critical; severity depends on type and stage.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain a healthy lifestyle; Avoid unnecessary exposure to harmful chemicals; Seek medical evaluation
     for persistent swollen lymph nodes.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

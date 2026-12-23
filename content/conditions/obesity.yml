@@ -11,54 +11,54 @@ last_reviewed_on: null
 symptoms:
 - term: weight gain
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: back pain
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: exercise intolerance
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent fatigue
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: shortness of breath
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: joint pain
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; legumes; lean protein; controlled portions; high-fiber
     foods; water. Avoid: Sugary drinks; fast food; fried foods; excessive refined carbohydrates; highly
     processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Brisk walking; cycling; swimming; strength training; low-impact aerobic exercise. Suggested
     duration: 30-60 minutes, most days; gradually increase activity.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Lifestyle treatment; anti-obesity medicines for eligible patients; bariatric surgery
     for selected patients. Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Endocrinologist / Obesity Medicine Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: BMI Assessment; Lipid Profile; Blood Glucose; HbA1c; Liver Function
     Tests; Thyroid Function Tests when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate to High; associated with multiple chronic diseases.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain a balanced diet; Exercise regularly; Maintain healthy sleep and daily routines.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -1,21 +1,38 @@
+/* Design tokens copied from digital-setup/tailwind.config.js so the two projects read as
+   one person's work. Dark surface, Space Grotesk for display, Outfit for body, with a
+   Kannada fallback in both stacks. */
+
 :root {
-  --ink: #0f172a;
-  --muted: #64748b;
-  --teal: #0e7490;
-  --line: #cbd5e1;
-  --bg: #f8fafc;
-  --warn-bg: #fef3c7;
-  --warn-ink: #78350f;
+  --bg: #020617;
+  --surface: #0f172a;
+  --surface-2: #111827;
+  --muted: #94a3b8;
+  --ink: #e2e8f0;
+  --line: #1e293b;
+  --teal: #22d3ee;
+  --indigo: #6366f1;
+  --warn-bg: #1c1917;
+  --warn-line: #b45309;
+  --warn-ink: #fcd34d;
+  --font-display: "Space Grotesk", "Noto Sans Kannada", system-ui, sans-serif;
+  --font-sans: "Outfit", "Noto Sans Kannada", system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  color: var(--ink);
+  font-family: var(--font-sans);
   background: var(--bg);
-  line-height: 1.6;
+  color: var(--ink);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
 }
 
 .site-header {
@@ -24,47 +41,46 @@ body {
   justify-content: space-between;
   gap: 1rem;
   padding: 1rem 1.5rem;
-  background: #fff;
+  background: var(--surface);
   border-bottom: 1px solid var(--line);
 }
 
 .brand {
-  font-weight: 700;
-  color: var(--teal);
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
   text-decoration: none;
+  letter-spacing: -0.01em;
 }
 
 .badge {
-  font-size: 0.75rem;
+  font-size: 0.7rem;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
   color: var(--muted);
   border: 1px solid var(--line);
   border-radius: 999px;
-  padding: 0.15rem 0.6rem;
+  padding: 0.2rem 0.65rem;
 }
 
 main {
   max-width: 46rem;
   margin: 0 auto;
-  padding: 3rem 1.5rem;
+  padding: 3.5rem 1.5rem;
 }
 
-h1 {
-  font-size: clamp(1.6rem, 4vw, 2.2rem);
-  line-height: 1.2;
-  margin: 0 0 1rem;
-}
+h1 { font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0 0 1rem; }
 
-.lead { font-size: 1.05rem; color: #334155; }
+.lead { font-size: 1.05rem; color: var(--muted); max-width: 40rem; }
 
 .notice {
   background: var(--warn-bg);
   color: var(--warn-ink);
-  border-left: 4px solid #d97706;
-  padding: 0.9rem 1rem;
+  border-left: 3px solid var(--warn-line);
+  padding: 0.9rem 1.1rem;
   border-radius: 0 6px 6px 0;
   font-size: 0.95rem;
+  margin: 1.5rem 0;
 }
 
 .status { color: var(--muted); font-size: 0.9rem; }
@@ -72,20 +88,28 @@ h1 {
 code {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   font-size: 0.85em;
-  background: #e2e8f0;
-  padding: 0.1rem 0.3rem;
+  background: var(--surface-2);
+  color: var(--teal);
+  padding: 0.1rem 0.35rem;
   border-radius: 4px;
 }
 
 .site-footer {
   border-top: 1px solid var(--line);
-  padding: 1.5rem;
+  padding: 1.75rem 1.5rem;
   text-align: center;
   color: var(--muted);
   font-size: 0.85rem;
 }
 
+a { color: var(--teal); }
+
 a:focus-visible, button:focus-visible {
-  outline: 3px solid var(--teal);
-  outline-offset: 2px;
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
 }

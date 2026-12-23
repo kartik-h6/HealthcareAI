@@ -11,54 +11,54 @@ last_reviewed_on: null
 symptoms:
 - term: insomnia
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent fatigue
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: irritability
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty concentrating
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dry mouth
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; legumes; lean protein; fish; healthy fats; controlled
     portions. Avoid: Large meals before bedtime; excessive alcohol; sugary drinks; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming; strength training; stretching. Suggested duration: 30-45
     minutes, 5 days/week.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: CPAP or other positive-airway-pressure treatment; dental appliances in selected cases;
     other specialist treatment. Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Sleep Medicine Specialist / Pulmonologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Polysomnography; Home Sleep Apnea Test; Oxygen Saturation Monitoring;
     Arterial Blood Gas when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate to High; untreated disease can increase cardiovascular risk.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain a healthy weight; Avoid excessive alcohol and sedatives before sleep; Seek evaluation
     for persistent loud snoring or daytime sleepiness.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

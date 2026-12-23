@@ -11,47 +11,47 @@ last_reviewed_on: null
 symptoms:
 - term: skin rash
   weight: 0.93
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: skin nodules
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: facial swelling
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: red skin
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; lean protein; low-glycemic foods; nuts. Avoid:
     Excessive refined carbohydrates; sugary foods; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming; moderate aerobic exercise; strength training. Suggested
     duration: 30 minutes, 5 days/week.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Topical retinoids; benzoyl peroxide; topical antibiotics; oral treatments for selected
     cases. Type: Prescription/OTC.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Dermatologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Hormone Tests when indicated; Testosterone; DHEAS; LH/FSH when
     hormonal disorder is suspected; Pregnancy Test before selected medicines.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; severe cases may cause permanent scarring.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Clean skin gently; Avoid squeezing pimples; Use non-comedogenic skin products.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

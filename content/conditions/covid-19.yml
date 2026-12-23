@@ -11,63 +11,63 @@ last_reviewed_on: null
 symptoms:
 - term: fever
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.93
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dry cough
   weight: 0.93
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of smell
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of taste
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: sore throat
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: shortness of breath
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle pain
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Fruits; vegetables; whole grains; lean protein; soups; adequate fluids. Avoid: Excessive
     alcohol; sugary drinks; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Gentle walking; stretching; gradual strengthening after recovery. Suggested duration:
     10-30 minutes, gradually increased according to symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Supportive treatment; antiviral treatment for eligible patients when prescribed. Type:
     Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: General Physician / Infectious Disease Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: RT-PCR; Rapid Antigen Test; Complete Blood Count; CRP; Oxygen
     Saturation; Chest Imaging when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; severe disease can occur.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain good hand hygiene; Improve indoor ventilation; Follow current vaccination and infection-control
     guidance.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

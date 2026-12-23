@@ -11,56 +11,56 @@ last_reviewed_on: null
 symptoms:
 - term: nasal congestion
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: facial swelling
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty breathing
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: runny nose
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Warm fluids; soups; fruits; vegetables; whole grains; lean protein; adequate water.
     Avoid: Alcohol; smoking; excessive sugary drinks; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Gentle walking; stretching; breathing exercises. Suggested duration: 10-20 minutes,
     as tolerated; rest during severe symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Saline nasal treatment; pain relievers; antibiotics only when bacterial infection is
     suspected or confirmed. Type: OTC/Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: ENT Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count when severe; CRP when indicated; Nasal Culture
     in selected cases.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; complications are uncommon.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Wash hands regularly; Avoid tobacco smoke and irritants; Manage allergies appropriately.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -11,54 +11,54 @@ last_reviewed_on: null
 symptoms:
 - term: anxiety
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty concentrating
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: irritability
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: insomnia
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: panic attacks
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: depression
   weight: 0.7
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; lean protein; nuts; seeds; adequate water; regular
     meals. Avoid: Excessive caffeine; excessive alcohol; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; jogging; cycling; yoga; relaxation exercises. Suggested duration: 20-30 minutes,
     most days.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: SSRIs; clomipramine in selected cases; psychotherapy such as exposure and response
     prevention. Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Psychiatrist / Clinical Psychologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Thyroid Function Tests; Complete Blood Count; Vitamin B12; Metabolic
     Panel when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Moderate; severe symptoms can significantly impair daily functioning.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Seek professional help for persistent intrusive thoughts or compulsions; Manage stress; Maintain
     regular sleep and daily routines.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

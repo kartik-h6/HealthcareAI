@@ -11,56 +11,56 @@ last_reviewed_on: null
 symptoms:
 - term: numbness
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent fatigue
   weight: 0.93
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: tingling feet
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle weakness
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty walking
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: memory loss
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: tingling hands
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Eggs; milk; yogurt; fish; meat; fortified foods; balanced protein-rich meals. Avoid:
     Highly restrictive diets without appropriate B12 supplementation; excessive alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; balance exercises; stretching; light strength training. Suggested
     duration: 20-30 minutes, most days, according to symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Vitamin B12 tablets or injections depending on the cause and severity. Type: Prescription/OTC.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Hematologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; Serum Vitamin B12; Methylmalonic Acid;
     Homocysteine; Peripheral Blood Smear; Folate Level.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate; prolonged deficiency can cause neurological damage.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Consume adequate vitamin B12; Address conditions that interfere with B12 absorption; Attend medical
     checkups when at risk.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

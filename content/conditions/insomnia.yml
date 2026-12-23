@@ -11,51 +11,51 @@ last_reviewed_on: null
 symptoms:
 - term: insomnia
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: irritability
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent fatigue
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty concentrating
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; lean protein; balanced meals; adequate water.
     Avoid: Caffeine late in the day; energy drinks; heavy meals before bedtime; excessive alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; yoga; stretching; moderate aerobic exercise. Suggested duration: 20-30 minutes,
     most days; avoid vigorous exercise immediately before bedtime.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Behavioral sleep treatment; short-term medicines may be prescribed in selected cases.
     Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Sleep Medicine Specialist / Psychiatrist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count when indicated; Thyroid Function Tests;
     Vitamin B12; Iron Studies when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; chronic insomnia can significantly affect health.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain a consistent sleep schedule; Limit caffeine late in the day; Create a quiet and comfortable
     sleeping environment.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

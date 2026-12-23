@@ -11,58 +11,58 @@ last_reviewed_on: null
 symptoms:
 - term: lower abdominal pain
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal tenderness
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: constipation
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent vomiting
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.71
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Follow medical instructions; maintain hydration if permitted before treatment; follow
     post-treatment nutrition advice. Avoid: Do not use food or home remedies as a substitute for emergency
     medical evaluation; avoid heavy meals if instructed to remain fasting.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest until medically treated; gradual walking after surgery or treatment; rehabilitation
     exercises if needed. Suggested duration: No strenuous exercise during acute appendicitis; follow surgical
     restrictions.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Emergency surgical evaluation; antibiotics and surgery when indicated. Type: Emergency/Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: General Surgeon / Emergency Medicine Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; CRP; Urinalysis; Pregnancy Test when appropriate;
     Electrolytes.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Critical if untreated; requires urgent medical evaluation.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: There is no reliable way to prevent most cases; Seek prompt medical care for worsening abdominal
     pain; Do not delay evaluation of suspected appendicitis.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

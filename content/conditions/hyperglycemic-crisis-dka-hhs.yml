@@ -11,59 +11,59 @@ last_reviewed_on: null
 symptoms:
 - term: excessive thirst
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: frequent urination
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dehydration
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent vomiting
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weakness
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: confusion
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal pain
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Follow prescribed diabetes meal plan; adequate fluids as medically advised; balanced
     carbohydrates; lean protein; vegetables. Avoid: Sugary drinks; excessive refined carbohydrates; skipping
     prescribed diabetes treatment; alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest and medical treatment during crisis; gradual walking after recovery and medical
     clearance. Suggested duration: No strenuous exercise during an active crisis; resume gradually after
     medical clearance.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Emergency intravenous fluids; insulin; electrolyte replacement and treatment of the
     underlying cause. Type: Emergency/Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Endocrinologist / Emergency Medicine Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Blood Glucose; Blood Ketones; Electrolytes; Venous/Arterial Blood
     Gas; Serum Osmolality; Kidney Function Tests; Urinalysis.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Critical; medical emergency requiring urgent treatment.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Follow prescribed diabetes treatment; Monitor blood glucose as advised; Seek medical care promptly
     during severe illness or persistent high glucose.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

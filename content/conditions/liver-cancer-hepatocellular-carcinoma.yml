@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: upper abdominal pain
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weight loss
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.79
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: jaundice
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal swelling
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: liver enlargement
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Adequate protein; vegetables; fruits; whole grains; nutrient-dense foods; adequate
     calories and fluids. Avoid: Alcohol; highly processed foods; excessive sugary foods; unnecessary supplements.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Gentle walking; stretching; light strengthening when medically cleared. Suggested duration:
     10-30 minutes, according to treatment tolerance and medical advice.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Surgery; ablation; embolization; targeted therapy; immunotherapy; other oncology treatment
     according to stage. Type: Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Hepatologist / Oncologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Alpha-Fetoprotein; Liver Function Tests; Bilirubin; Albumin;
     PT/INR; CT/MRI Liver Imaging.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Critical; requires specialist cancer treatment.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Prevent hepatitis B through vaccination; Reduce risk of chronic liver disease; Attend medical
     monitoring when chronic liver disease is present.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

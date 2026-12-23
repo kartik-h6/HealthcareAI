@@ -1,6 +1,6 @@
 """Triage endpoint.
 
-POST /api/triage is the whole product surface in v2.0. The server-rendered
+POST /api/triage is the whole product surface in v1.0. The server-rendered
 form arrives in Phase 4 and will call the same build_response() path, so there
 is exactly one place where the safety boundaries are enforced.
 """

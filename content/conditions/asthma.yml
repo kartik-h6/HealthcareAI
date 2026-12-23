@@ -11,53 +11,53 @@ last_reviewed_on: null
 symptoms:
 - term: wheezing
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: shortness of breath
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dry cough
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty breathing
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: chest tightness
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: rapid breathing
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Fruits; vegetables; whole grains; fish; nuts; adequate water; balanced meals. Avoid:
     Smoking exposure; excessive processed foods; foods that individually trigger symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; swimming; cycling; breathing exercises; gentle stretching. Suggested duration:
     20-30 minutes, most days; adjust according to symptoms.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Inhaled corticosteroids; bronchodilators; combination inhalers. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Pulmonologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Spirometry; Peak Expiratory Flow; Bronchodilator Test; Allergy
     Tests; FeNO Test when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate; severe attacks can be life-threatening.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Avoid known triggers; Do not smoke or inhale tobacco smoke; Follow the prescribed asthma action
     plan.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

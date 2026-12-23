@@ -11,58 +11,58 @@ last_reviewed_on: null
 symptoms:
 - term: abdominal swelling
   weight: 0.97
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal fluid accumulation
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: jaundice
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: easy bruising
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: swollen legs
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Low-sodium foods when fluid retention is present; adequate protein; vegetables;
     fruits; whole grains; balanced meals. Avoid: High-sodium foods; alcohol; processed meats; excessive
     salty snacks.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; gentle cycling; stretching; low-impact activity when medically cleared. Suggested
     duration: Avoid heavy lifting and strenuous activity when advised because of bleeding risk.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Beta-blockers; treatment of variceal bleeding; diuretics and other medicines for complications
     when indicated. Type: Prescription/Emergency.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Hepatologist / Gastroenterologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Liver Function Tests; Complete Blood Count; PT/INR; Albumin;
     Doppler Ultrasound; Kidney Function Tests.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; gastrointestinal bleeding can be life-threatening.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Prevent and manage chronic liver disease; Avoid excessive alcohol; Follow regular liver-specialist
     care.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

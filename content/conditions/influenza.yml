@@ -11,62 +11,62 @@ last_reviewed_on: null
 symptoms:
 - term: muscle pain
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: high fever
   weight: 0.93
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.81
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: chills
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: sore throat
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: runny nose
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dry cough
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Soups; fruits; vegetables; easily digestible foods; lean protein; adequate fluids.
     Avoid: Alcohol; excessive greasy foods; inadequate fluids.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest initially; gentle walking and stretching after fever resolves. Suggested duration:
     10-20 minutes initially; gradually increase.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Antiviral medicines for eligible patients; supportive treatment. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: General Physician / Infectious Disease Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Rapid Influenza Diagnostic Test; RT-PCR; Complete Blood Count;
     Chest X-ray when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; complications can be serious.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Get recommended seasonal vaccination; Wash hands regularly; Avoid close contact with people who
     are sick.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

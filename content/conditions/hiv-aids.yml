@@ -11,58 +11,58 @@ last_reviewed_on: null
 symptoms:
 - term: weight loss
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent fever
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: swollen lymph nodes
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent diarrhea
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: night sweats
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: frequent infections
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Lean protein; vegetables; fruits; whole grains; legumes; healthy fats; adequate
     calories; safe food and water. Avoid: Unsafe raw foods when immunity is reduced; unpasteurized products
     when medically restricted; excessive alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming; resistance training; stretching. Suggested duration: 30
     minutes, most days, gradually increased according to fitness and medical condition.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Combination antiretroviral therapy; treatment and prevention of opportunistic infections.
     Type: Prescription/Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Infectious Disease Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: HIV Antigen/Antibody Test; HIV Viral Load; CD4 Count; Complete
     Blood Count; Kidney Function Tests; Liver Function Tests.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; requires lifelong medical management.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Use appropriate HIV prevention methods; Do not share needles; Get tested and receive treatment
     when indicated.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -11,51 +11,51 @@ last_reviewed_on: null
 symptoms:
 - term: itching
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: skin rash
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: peeling skin
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: red skin
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dry skin patch
   weight: 0.71
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; lean protein; balanced meals; adequate water.
     Avoid: Excessive sugary foods; excessive alcohol; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming when skin condition permits; stretching. Suggested duration:
     20-30 minutes, most days.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Topical or oral antifungal medicines depending on infection site and severity. Type:
     Prescription/OTC.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Dermatologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: KOH Microscopy; Fungal Culture; Skin Scraping; Nail Clipping
     Examination; Wood''s Lamp when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; severe infection is possible in immunocompromised
     people.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Keep skin clean and dry; Avoid sharing towels and clothing; Wear breathable footwear and clothing.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

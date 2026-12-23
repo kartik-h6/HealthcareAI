@@ -11,59 +11,59 @@ last_reviewed_on: null
 symptoms:
 - term: confusion
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: high fever
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: rapid breathing
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: cold hands
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: low blood pressure
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: rapid heartbeat
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Adequate protein; nutrient-dense foods; vegetables; fruits; whole grains; adequate
     calories and fluids as medically advised. Avoid: Alcohol; highly processed foods; inadequate nutrition;
     unsafe foods during hospitalization.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest and rehabilitation during recovery; gentle mobility; walking after stabilization.
     Suggested duration: No strenuous exercise during active sepsis; gradual rehabilitation after medical
     clearance.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Intravenous antibiotics; intravenous fluids; vasopressors and organ-support treatment
     when required. Type: Emergency/Hospital.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Critical Care Specialist / Infectious Disease Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; Blood Cultures; Serum Lactate; CRP; Procalcitonin;
     Kidney Function Tests; Liver Function Tests; Blood Gas.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Critical; medical emergency requiring immediate treatment.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Prevent infections through vaccination and hygiene; Treat serious infections promptly; Seek urgent
     medical care when severe infection symptoms develop.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

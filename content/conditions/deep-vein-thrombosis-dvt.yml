@@ -11,53 +11,53 @@ last_reviewed_on: null
 symptoms:
 - term: swollen legs
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: leg swelling
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle pain
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty walking
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: red skin
   weight: 0.71
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; lean protein; fish; nuts; adequate hydration.
     Avoid: Dehydration; excessive alcohol; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Gentle walking and movement after medical clearance; prescribed rehabilitation exercises.
     Suggested duration: Follow medical advice; avoid strenuous exercise until cleared.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Anticoagulants; other clot-management treatment depending on severity. Type: Prescription/Emergency.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Vascular Specialist / Hematologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: D-dimer; Doppler Ultrasound; Complete Blood Count; Coagulation
     Tests; CT/MR Venography when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; can cause life-threatening pulmonary embolism.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Avoid prolonged immobility; Move regularly during long travel; Discuss clot-prevention measures
     with a doctor when at increased risk.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

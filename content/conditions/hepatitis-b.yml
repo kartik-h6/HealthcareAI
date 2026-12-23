@@ -11,62 +11,62 @@ last_reviewed_on: null
 symptoms:
 - term: fatigue
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: jaundice
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dark urine
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: vomiting
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal pain
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: joint pain
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; legumes; lean protein; healthy fats; adequate
     water. Avoid: Alcohol; excessive saturated fat; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming; light strength training; stretching. Suggested duration:
     30 minutes, 5 days/week, as tolerated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Antiviral therapy for patients who meet treatment criteria; specialist monitoring.
     Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Gastroenterologist / Hepatologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: HBsAg; Anti-HBc; Anti-HBs; HBeAg; HBV DNA; Liver Function Tests.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Variable; can become chronic and cause serious liver disease.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Follow recommended vaccination; Avoid sharing needles or personal items contaminated with blood;
     Practice safer sex.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

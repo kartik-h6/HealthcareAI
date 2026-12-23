@@ -11,53 +11,53 @@ last_reviewed_on: null
 symptoms:
 - term: high blood pressure
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weight gain
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weight loss
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: excessive thirst
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: exercise intolerance
   weight: 0.71
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; legumes; lean protein; fish; nuts; healthy fats.
     Avoid: Sugary drinks; refined carbohydrates; excess salt; processed foods; excessive saturated fat.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Brisk walking; cycling; swimming; strength training; aerobic exercise. Suggested duration:
     30-60 minutes, most days.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Medicines targeting blood pressure, cholesterol, glucose, and other individual risk
     factors. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Endocrinologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Fasting Blood Glucose; HbA1c; Lipid Profile; Blood Pressure;
     Waist Circumference; Liver Function Tests when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; increases risk of diabetes and cardiovascular disease.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain a healthy weight; Exercise regularly; Control blood pressure, blood sugar, and cholesterol.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

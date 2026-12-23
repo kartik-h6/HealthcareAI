@@ -1,6 +1,6 @@
-# The v1 content import
+# The v0 content import
 
-`scripts/import_v1_content.py` converted the earlier project's clinical CSVs into the
+`scripts/import_v0_content.py` converted the v0 clinical CSVs into the
 content model of this repository. This note records what came across, what did not, and
 what has to happen before any of it can be shown to anyone.
 
@@ -8,7 +8,7 @@ what has to happen before any of it can be shown to anyone.
 
 100 conditions, from 13 CSVs, producing 700 content blocks:
 
-| v1 CSV | → content kind | Notes |
+| v0 CSV | → content kind | Notes |
 |---|---|---|
 | `diet.csv` | `diet` | Recommended and Avoid combined into one block |
 | `exercise.csv` | `activity` | Exercise and duration |
@@ -24,7 +24,7 @@ at twelve per condition.
 
 ## What was not imported, and why
 
-| v1 CSV | Reason |
+| v0 CSV | Reason |
 |---|---|
 | `disease_causes.csv` | Clinician-facing reference, no matching patient-navigation kind, unsourced |
 | `disease_complications.csv` | Same |
@@ -47,7 +47,7 @@ repair.
 
 ## The placeholder source
 
-`sources.yml` contains exactly one entry, `src-v1-unsourced`, marked `placeholder: true`.
+`sources.yml` contains exactly one entry, `src-v0-unsourced`, marked `placeholder: true`.
 Every imported claim points at it. It is not a source — it is a marker that says the
 source is missing.
 

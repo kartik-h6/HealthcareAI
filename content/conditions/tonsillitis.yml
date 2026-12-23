@@ -11,56 +11,56 @@ last_reviewed_on: null
 symptoms:
 - term: sore throat
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty swallowing
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: bad breath
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: headache
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fever
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: swollen lymph nodes
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Warm fluids; soups; soft foods; yogurt if tolerated; fruits; lean protein; adequate
     water. Avoid: Very spicy foods; alcohol; smoking; hard foods that irritate the throat.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest during acute illness; gentle walking after recovery; stretching. Suggested duration:
     10-20 minutes after symptoms improve.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Pain-relief medicines; antibiotics for confirmed or suspected bacterial infection when
     indicated. Type: OTC/Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: ENT Specialist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Rapid Strep Test; Throat Culture; Complete Blood Count when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Mild to Moderate; severe complications are uncommon.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Wash hands regularly; Avoid sharing utensils with people who are sick; Treat throat infections
     appropriately.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

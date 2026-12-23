@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: shortness of breath
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: swollen legs
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: rapid heartbeat
   weight: 0.77
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty breathing
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent cough
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: exercise intolerance
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits as medically appropriate; whole grains; lean protein; low-sodium
     foods; adequate nutrition. Avoid: High-sodium foods; processed meats; packaged soups; excessive fluids
     if medically restricted; excessive alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; stationary cycling; cardiac rehabilitation; gentle strength training. Suggested
     duration: 10-30 minutes, gradually increased under medical supervision.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Diuretics; ACE inhibitors/ARBs/ARNI; beta-blockers; mineralocorticoid receptor antagonists;
     SGLT2 inhibitors. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Cardiologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: BNP or NT-proBNP; ECG; Echocardiogram; Complete Blood Count;
     Kidney Function Tests; Electrolytes; Chest X-ray.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High to Critical; requires ongoing medical management.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Control blood pressure and diabetes; Avoid smoking; Maintain a heart-healthy lifestyle.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

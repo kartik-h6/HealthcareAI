@@ -11,49 +11,49 @@ last_reviewed_on: null
 symptoms:
 - term: high blood pressure
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: exercise intolerance
   weight: 0.8
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: chest pain
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dizziness
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Oats; barley; vegetables; fruits; legumes; nuts; seeds; fish; healthy oils. Avoid:
     Fried foods; processed meats; trans fats; excessive saturated fat; sugary foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Brisk walking; jogging; cycling; swimming; aerobic exercise; strength training. Suggested
     duration: 30-45 minutes, 5 days/week.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Statins; ezetimibe; other lipid-lowering medicines when indicated. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Endocrinologist / Cardiologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Lipid Profile; Total Cholesterol; LDL; HDL; Triglycerides; Blood
     Glucose; HbA1c when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Moderate; increases long-term cardiovascular risk.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Eat a heart-healthy diet; Exercise regularly; Maintain a healthy weight.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

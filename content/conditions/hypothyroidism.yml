@@ -11,55 +11,55 @@ last_reviewed_on: null
 symptoms:
 - term: cold intolerance
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weight gain
   weight: 0.78
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: constipation
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: hair loss
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: dry skin
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: depression
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; lean protein; normal dietary iodine; balanced
     meals. Avoid: Excessive iodine supplements; highly processed foods; crash diets.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; swimming; strength training; stretching. Suggested duration: 30-45
     minutes, 5 days/week.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Levothyroxine. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Endocrinologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: TSH; Free T4; Anti-TPO Antibodies; Anti-Thyroglobulin Antibodies
     when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Usually Moderate; severe untreated disease can become dangerous.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Attend regular thyroid checkups; Take prescribed treatment correctly; Maintain a balanced diet.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

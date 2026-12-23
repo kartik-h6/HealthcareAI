@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One-time import of the earlier project's clinical content into content/.
 
-    python scripts/import_v1_content.py --dataset /path/to/v1/dataset
+    python scripts/import_v0_content.py --dataset /path/to/v0/dataset
 
 What this does and does not do
 ------------------------------
@@ -29,11 +29,11 @@ from pathlib import Path
 import pandas as pd
 import yaml
 
-PLACEHOLDER_SOURCE = "src-v1-unsourced"
+PLACEHOLDER_SOURCE = "src-v0-unsourced"
 MIN_SYMPTOM_WEIGHT = 0.30
 MAX_SYMPTOMS = 12
 
-# v1 CSV column -> content block kind
+# v0 CSV column -> content block kind
 BLOCK_MAP = {
     "diet": ("diet", ["Recommended", "Avoid"]),
     "exercise": ("activity", ["Exercise", "Duration"]),
@@ -104,9 +104,9 @@ def main() -> int:
     diet = pd.read_csv(src / "diet.csv")
     names = [clean(n) for n in diet["Disease"]]
     names = [n for n in names if n]
-    print(f"conditions in v1 content: {len(names)}")
+    print(f"conditions in v0 content: {len(names)}")
 
-    # v1 training data uses a slightly different label for one condition.
+    # v0 training data uses a slightly different label for one condition.
     alias = {"Gastroesophageal Reflux Disease (GERD)": "GERD"}
 
     tables = {}

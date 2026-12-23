@@ -1,4 +1,4 @@
-# HealthcareAI v2
+# HealthcareAI v1
 
 **Symptom triage and patient education for a defined condition set, in which every
 clinical statement shown to a user is tied to a cited source, and the system is designed
@@ -9,16 +9,38 @@ An educational and research tool for the Department of Pharmacy Practice, M.Phar
 
 ---
 
-## What this is, and what it deliberately is not
+## Documents
 
-v1 of this project predicted a disease from a list of symptoms using a RandomForest
-trained on 48,000 generated rows, and reported the resulting accuracy. That accuracy
-measured the generator, not medicine, and the system handed a user a disease label with
-no instruction about what to do next.
+| | |
+|---|---|
+| [`docs/00_PRD.md`](docs/00_PRD.md) | The product requirements: the question, the gap, the user, the refusals, the success criteria |
+| [`docs/01_TECH-STACK.md`](docs/01_TECH-STACK.md) | What it is built with, what was rejected and why |
+| [`docs/02_GUIDELINES.md`](docs/02_GUIDELINES.md) | Engineering, content, clinical-safety and honesty rules |
+| [`docs/03_REFERENCES.md`](docs/03_REFERENCES.md) | The evidence hierarchy and how a claim gets a source |
+| [`docs/04_GLOSSARY.md`](docs/04_GLOSSARY.md) | One system, one set of words |
+| [`docs/DECISIONS.md`](docs/DECISIONS.md) | Decision / Why / Rejected / Source |
+| [`docs/CONTENT-IMPORT.md`](docs/CONTENT-IMPORT.md) | What came across from v0, what did not, and the path to 25 published conditions |
 
-v2 moves the claim to something that can be defended:
+---
 
-| | v1 | v2 |
+## Version history
+
+Three things sit behind this repository, and the difference between them matters.
+
+| | What it is | State |
+|---|---|---|
+| **v0** | `Jagannatha-dev/HealthcareAI` — the original skeleton: Flask, an Oracle backend, a RandomForest symptom classifier over generated data, sixteen content CSVs | Never deployed. Kept as the reference for what not to do |
+| **Review layer** | `kartik-h6/Healthcare-AI` — my fork of v0, where I raised 11 issues and 6 pull requests against it | Not a product version. A record of review and documentation |
+| **v1** | This repository — built from scratch against the PRD in `docs/00_PRD.md` | In development |
+
+v0 predicted a disease from a list of symptoms using a RandomForest trained on 48,000
+generated rows, and reported the resulting accuracy. That accuracy measured the
+generator, not medicine, and it handed a user a disease label with no instruction about
+what to do next.
+
+v1 moves the claim to something that can be defended:
+
+| | v0 | v1 |
 |---|---|---|
 | Output | A predicted disease and a confidence score | A triage tier, then conditions worth discussing with a clinician |
 | Data | 48,000 synthetic rows from a generator with seed 42 | No training data. A curated content set, each claim sourced |
@@ -122,8 +144,10 @@ content/
   schema/              JSON Schema for a condition file
 scripts/
   validate_content.py  the CI gate
-  import_v1_content.py one-time import of the earlier project's CSVs
+  import_v0_content.py one-time import of the v0 CSVs
   seed.py              content → database
+docs/                  00 PRD, 01 tech stack, 02 guidelines, 03 references,
+                       04 glossary, DECISIONS, CONTENT-IMPORT
 tests/                 engine, retrieval, refusal, and the gate itself
 ```
 
@@ -142,7 +166,7 @@ tests/                 engine, retrieval, refusal, and the gate itself
 | 6 · Write-up — evaluation report | — |
 
 **The content is imported but unsourced.** The earlier project's clinical CSVs were
-converted into 100 draft condition files by `scripts/import_v1_content.py`. That project
+converted into 100 draft condition files by `scripts/import_v0_content.py`. That project
 recorded no reference for any statement it made, so every imported claim points at a
 single placeholder entry in `content/sources.yml`, and the validator reports **0% verified
 coverage**. Nothing imported is publishable. The path from 100 unsourced drafts to 25
@@ -169,7 +193,7 @@ sourced, reviewed conditions is described in [docs/CONTENT-IMPORT.md](docs/CONTE
 ## Prior work
 
 An earlier team project I reviewed and contributed documentation to — 11 issues raised,
-6 pull requests, 2 merged. v2 is a ground-up rewrite: no code or content carried over.
+6 pull requests, 2 merged. v1 is a ground-up rewrite: no code carried over.
 The content taxonomy follows that project's schema.
 
 ## License

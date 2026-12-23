@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: joint stiffness
   weight: 0.97
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: joint swelling
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: joint pain
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: muscle pain
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: weakness
   weight: 0.73
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty walking
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Fatty fish; vegetables; fruits; whole grains; legumes; nuts; olive oil. Avoid: Highly
     processed foods; excessive saturated fat; excessive alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; swimming; cycling; gentle stretching; joint mobility exercises. Suggested
     duration: 20-30 minutes, 3-5 days/week, as tolerated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: DMARDs; biologic medicines; corticosteroids or other anti-inflammatory treatment when
     prescribed. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Rheumatologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Rheumatoid Factor; Anti-CCP Antibodies; ESR; CRP; Complete Blood
     Count; ANA when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: Moderate to High; can cause progressive joint damage.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Do not smoke; Maintain regular physical activity; Seek early medical evaluation for persistent
     joint symptoms.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

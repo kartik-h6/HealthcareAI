@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: memory loss
   weight: 0.96
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty concentrating
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty writing
   weight: 0.79
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty reading
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: personality changes
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: difficulty speaking
   weight: 0.71
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: confusion
   weight: 0.7
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Vegetables; fruits; whole grains; fish; legumes; nuts; healthy fats; adequate water.
     Avoid: Excessive saturated fat; highly processed foods; excessive alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; balance exercises; light strength training; stretching. Suggested duration:
     20-30 minutes, most days.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Cholinesterase inhibitors; memantine; other disease-specific treatments when appropriate.
     Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Neurologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; Thyroid Function Tests; Vitamin B12; Electrolytes;
     Brain MRI/CT; Cognitive Assessment.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; progressive condition affecting cognition and independence.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Maintain regular physical activity; Control cardiovascular risk factors; Stay socially and mentally
     active.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -11,56 +11,56 @@ last_reviewed_on: null
 symptoms:
 - term: shortness of breath
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: persistent cough
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: wheezing
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: exercise intolerance
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: chest tightness
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: productive cough
   weight: 0.71
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Protein-rich foods; fruits; vegetables; whole grains; adequate fluids; small frequent
     meals if needed. Avoid: Smoking; excessive alcohol; very large meals; highly processed foods.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; stationary cycling; pulmonary rehabilitation exercises; breathing exercises.
     Suggested duration: 20-30 minutes, most days, as tolerated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Bronchodilators; inhaled corticosteroids when indicated; other prescribed inhalers.
     Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Pulmonologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Spirometry; Oxygen Saturation; Arterial Blood Gas; Chest X-ray;
     Complete Blood Count.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; progressive disease with possible respiratory failure.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Do not smoke; Avoid air pollution and harmful fumes; Stay physically active and maintain vaccinations.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

@@ -11,57 +11,57 @@ last_reviewed_on: null
 symptoms:
 - term: fever
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: upper abdominal pain
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: vomiting
   weight: 0.81
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: rapid heartbeat
   weight: 0.76
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: abdominal tenderness
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: loss of appetite
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Small low-fat meals when medically permitted; vegetables; fruits; whole grains;
     lean protein; adequate fluids. Avoid: Fried foods; greasy foods; high-fat meals; alcohol.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Rest during acute illness; gentle walking after treatment; stretching during recovery.
     Suggested duration: Avoid strenuous exercise during acute illness; gradual return after medical clearance.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Pain relief; antibiotics when infection is suspected; urgent surgical evaluation. Type:
     Prescription/Emergency.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: General Surgeon / Gastroenterologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Complete Blood Count; CRP; Liver Function Tests; Bilirubin; Amylase/Lipase
     when indicated.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; untreated infection can cause serious complications.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Manage gallstone disease appropriately; Maintain a healthy weight; Seek medical care promptly
     for severe upper abdominal pain.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft

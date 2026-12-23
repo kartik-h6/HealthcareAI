@@ -11,60 +11,60 @@ last_reviewed_on: null
 symptoms:
 - term: reduced urine output
   weight: 0.95
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: fatigue
   weight: 0.94
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: nausea
   weight: 0.8
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: itching
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: shortness of breath
   weight: 0.75
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: swollen legs
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: high blood pressure
   weight: 0.74
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 - term: vomiting
   weight: 0.72
-  source: src-v1-unsourced
+  source: src-v0-unsourced
 red_flags: []
 content:
 - kind: diet
   body: 'Recommended: Individualized kidney-friendly foods; appropriate protein; controlled sodium; suitable
     fruits and vegetables according to potassium level; adequate calories. Avoid: Excess sodium; excessive
     protein when restricted; foods high in potassium or phosphorus when medically restricted.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: activity
   body: 'Activity: Walking; cycling; light strength training; stretching. Suggested duration: 20-30 minutes,
     3-5 days/week, according to medical advice.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: medicine
   body: 'Medicine: Medicines to control blood pressure; kidney-protective medicines; treatment of anemia
     and other complications. Type: Prescription.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: specialist
   body: 'Specialist to consult: Nephrologist.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: tests
   body: 'Investigations usually ordered: Serum Creatinine; eGFR; Urine Albumin-to-Creatinine Ratio; Electrolytes;
     Blood Urea Nitrogen; Urinalysis.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: severity
   body: 'Typical severity: High; progressive disease can lead to kidney failure.'
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
 - kind: prevention
   body: Control blood pressure; Control diabetes; Avoid unnecessary NSAID use.
-  source: src-v1-unsourced
+  source: src-v0-unsourced
   status: draft
