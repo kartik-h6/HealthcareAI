@@ -1,0 +1,70 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: gerd
+name: GERD
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: heartburn
+  weight: 0.97
+  source: src-v1-unsourced
+- term: acid reflux
+  weight: 0.96
+  source: src-v1-unsourced
+- term: bad breath
+  weight: 0.78
+  source: src-v1-unsourced
+- term: chest pain
+  weight: 0.77
+  source: src-v1-unsourced
+- term: persistent cough
+  weight: 0.76
+  source: src-v1-unsourced
+- term: sore throat
+  weight: 0.75
+  source: src-v1-unsourced
+- term: difficulty swallowing
+  weight: 0.75
+  source: src-v1-unsourced
+- term: hoarseness
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; whole grains; lean protein; non-acidic fruits; smaller meals. Avoid:
+    Large meals; late-night meals; fried foods; excessive fatty foods; alcohol; caffeine if it triggers
+    symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; gentle stretching; light yoga; upright low-impact exercise. Suggested duration:
+    20-30 minutes, most days; avoid exercise immediately after meals.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Proton-pump inhibitors; H2-receptor blockers; other acid-reducing treatment. Type:
+    Prescription/OTC.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Upper GI Endoscopy when indicated; 24-hour Esophageal pH Monitoring;
+    Esophageal Manometry when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; chronic disease can cause complications.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a healthy weight; Avoid lying down soon after meals; Limit foods that trigger reflux.
+  source: src-v1-unsourced
+  status: draft

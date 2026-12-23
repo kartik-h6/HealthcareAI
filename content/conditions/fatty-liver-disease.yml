@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: fatty-liver-disease
+name: Fatty Liver Disease
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: upper abdominal pain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.94
+  source: src-v1-unsourced
+- term: weight gain
+  weight: 0.79
+  source: src-v1-unsourced
+- term: liver enlargement
+  weight: 0.75
+  source: src-v1-unsourced
+- term: abdominal swelling
+  weight: 0.72
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.69
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fish; lean protein; nuts; healthy fats.
+    Avoid: Alcohol; sugary drinks; refined carbohydrates; excessive fried foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Brisk walking; cycling; swimming; strength training. Suggested duration: 30-45 minutes,
+    5 days/week.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Lifestyle management; medicines for associated metabolic conditions when prescribed.
+    Type: Prescription/Lifestyle.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist / Hepatologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Liver Function Tests; ALT; AST; Lipid Profile; Blood Glucose;
+    HbA1c; Abdominal Ultrasound.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; can progress to liver fibrosis.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a healthy weight; Exercise regularly; Limit alcohol intake.
+  source: src-v1-unsourced
+  status: draft

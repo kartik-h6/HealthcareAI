@@ -1,0 +1,70 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: dengue
+name: Dengue
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: headache
+  weight: 0.96
+  source: src-v1-unsourced
+- term: high fever
+  weight: 0.95
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.95
+  source: src-v1-unsourced
+- term: skin rash
+  weight: 0.81
+  source: src-v1-unsourced
+- term: nausea
+  weight: 0.78
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.78
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.76
+  source: src-v1-unsourced
+- term: muscle pain
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Oral rehydration solution when advised; water; soups; fruits; vegetables; easily
+    digestible nutritious foods; adequate protein. Avoid: Alcohol; dehydration; excessive sugary drinks;
+    unnecessary supplements or medicines.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Rest; gentle stretching during recovery; gradual walking after medical clearance. Suggested
+    duration: Start with 5-10 minutes after recovery; increase gradually.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Oral rehydration and supportive treatment; hospital treatment for severe cases. Type:
+    Supportive.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: General Physician / Infectious Disease Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; Platelet Count; NS1 Antigen; Dengue IgM;
+    Dengue IgG; Hematocrit.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Moderate; severe dengue can be life-threatening.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Prevent mosquito bites; Remove standing water around the home; Use mosquito nets or repellents.
+  source: src-v1-unsourced
+  status: draft

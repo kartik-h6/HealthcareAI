@@ -1,0 +1,70 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: hepatitis-a
+name: Hepatitis A
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: fatigue
+  weight: 0.96
+  source: src-v1-unsourced
+- term: jaundice
+  weight: 0.95
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.95
+  source: src-v1-unsourced
+- term: abdominal pain
+  weight: 0.8
+  source: src-v1-unsourced
+- term: nausea
+  weight: 0.77
+  source: src-v1-unsourced
+- term: pale stool
+  weight: 0.75
+  source: src-v1-unsourced
+- term: dark urine
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fever
+  weight: 0.75
+  source: src-v1-unsourced
+- term: vomiting
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Fruits; vegetables; whole grains; lean protein; adequate fluids. Avoid: Alcohol;
+    unnecessary supplements; very fatty foods if they worsen symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; light stretching; gentle mobility exercises. Suggested duration: 15-30 minutes,
+    as tolerated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Supportive treatment; hydration and symptom management. Type: Supportive.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist / Hepatologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Anti-HAV IgM; Liver Function Tests; Bilirubin; ALT; AST.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; rarely causes acute liver failure.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Practice good hand hygiene; Drink safe water; Follow recommended vaccination.
+  source: src-v1-unsourced
+  status: draft

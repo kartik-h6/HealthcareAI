@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: major-depressive-disorder
+name: Major Depressive Disorder
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: persistent fatigue
+  weight: 0.95
+  source: src-v1-unsourced
+- term: depression
+  weight: 0.94
+  source: src-v1-unsourced
+- term: mood swings
+  weight: 0.74
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.72
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.71
+  source: src-v1-unsourced
+- term: insomnia
+  weight: 0.71
+  source: src-v1-unsourced
+- term: difficulty concentrating
+  weight: 0.7
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fish; nuts; lean protein; regular balanced
+    meals. Avoid: Excessive alcohol; highly processed foods; excessive sugary foods; skipping meals.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; jogging; cycling; swimming; yoga; strength training. Suggested duration: 30-45
+    minutes, 3-5 days/week.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Antidepressants; psychotherapy; other treatments based on clinical assessment. Type:
+    Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Psychiatrist / Clinical Psychologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Thyroid Function Tests; Complete Blood Count; Vitamin B12; Vitamin
+    D; Metabolic Panel when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; severe cases require urgent mental health support.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain social connections; Exercise regularly and maintain a healthy routine; Seek professional
+    help when symptoms persist.
+  source: src-v1-unsourced
+  status: draft

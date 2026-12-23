@@ -122,6 +122,7 @@ content/
   schema/              JSON Schema for a condition file
 scripts/
   validate_content.py  the CI gate
+  import_v1_content.py one-time import of the earlier project's CSVs
   seed.py              content → database
 tests/                 engine, retrieval, refusal, and the gate itself
 ```
@@ -133,16 +134,19 @@ tests/                 engine, retrieval, refusal, and the gate itself
 | Phase | State |
 |---|---|
 | 0 · Foundations — repo, config, CI, citation gate, triage and retrieval engines | **done** |
-| 1 · Content — schema, source registry, 25 conditions sourced end to end | not started |
+| 1 · Content — schema, source registry, 25 conditions sourced end to end | **100 drafts imported, 0 sourced** |
 | 2 · Triage — rule table populated from a published protocol, 50-vignette suite | engine ready, rules pending |
 | 3 · Retrieval — recall@3 on 100 labelled vignettes | engine ready, evaluation pending |
 | 4 · Interface — intake form, result page, PDF export, accessibility, second language | index page only |
 | 5 · Governance — review queue, audit log, DPDP data note, safety case | models ready |
 | 6 · Write-up — evaluation report | — |
 
-**The content set is empty by design.** The scaffold ships with zero clinical claims
-rather than invented ones. Coverage reads 0/25 until a person sources and enters each
-condition against a real reference.
+**The content is imported but unsourced.** The earlier project's clinical CSVs were
+converted into 100 draft condition files by `scripts/import_v1_content.py`. That project
+recorded no reference for any statement it made, so every imported claim points at a
+single placeholder entry in `content/sources.yml`, and the validator reports **0% verified
+coverage**. Nothing imported is publishable. The path from 100 unsourced drafts to 25
+sourced, reviewed conditions is described in [docs/CONTENT-IMPORT.md](docs/CONTENT-IMPORT.md).
 
 ---
 
@@ -154,7 +158,9 @@ condition against a real reference.
 3. One claim, one source. Do not cite a page range for a whole condition; cite the
    specific statement. Where the source is silent, leave the field out and the UI says
    "not covered". An empty field is honest; a guessed one is not.
-4. Run `python scripts/validate_content.py` before committing.
+4. Run `python scripts/validate_content.py` before committing. It reports two numbers:
+   blocks with a source id, and blocks with a *verified* (non-placeholder) source. Only
+   the second one counts.
 5. A condition reaches `status: published` only after a reviewer has signed it off, with
    the date recorded in `last_reviewed_on`.
 

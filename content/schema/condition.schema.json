@@ -2,26 +2,70 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Condition content file",
   "type": "object",
-  "required": ["slug", "name", "body_system", "status", "symptoms", "content"],
+  "required": [
+    "slug",
+    "name",
+    "body_system",
+    "status",
+    "symptoms",
+    "content"
+  ],
   "additionalProperties": false,
   "properties": {
-    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
-    "name": { "type": "string", "minLength": 3 },
-    "icd10": { "type": ["string", "null"] },
-    "body_system": { "type": "string" },
-    "status": { "enum": ["draft", "in_review", "published"] },
-    "last_reviewed_on": { "type": ["string", "null"], "format": "date" },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 3
+    },
+    "icd10": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "body_system": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "in_review",
+        "published"
+      ]
+    },
+    "last_reviewed_on": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
     "symptoms": {
       "type": "array",
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["term", "weight", "source"],
+        "required": [
+          "term",
+          "weight",
+          "source"
+        ],
         "additionalProperties": false,
         "properties": {
-          "term": { "type": "string" },
-          "weight": { "type": "number", "minimum": 0, "maximum": 1 },
-          "source": { "type": "string" }
+          "term": {
+            "type": "string"
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "source": {
+            "type": "string"
+          }
         }
       }
     },
@@ -29,15 +73,43 @@
       "type": "array",
       "items": {
         "type": "object",
-        "required": ["term", "tier", "protocol_ref", "source"],
+        "required": [
+          "term",
+          "tier",
+          "protocol_ref",
+          "source"
+        ],
         "additionalProperties": false,
         "properties": {
-          "term": { "type": "string" },
-          "age_band": { "enum": ["any", "adult", "child", "older_adult"] },
-          "min_duration_days": { "type": "integer", "minimum": 0 },
-          "tier": { "enum": ["emergency", "urgent", "routine", "self_care"] },
-          "protocol_ref": { "type": "string" },
-          "source": { "type": "string" }
+          "term": {
+            "type": "string"
+          },
+          "age_band": {
+            "enum": [
+              "any",
+              "adult",
+              "child",
+              "older_adult"
+            ]
+          },
+          "min_duration_days": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "tier": {
+            "enum": [
+              "emergency",
+              "urgent",
+              "routine",
+              "self_care"
+            ]
+          },
+          "protocol_ref": {
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
         }
       }
     },
@@ -46,15 +118,41 @@
       "minItems": 1,
       "items": {
         "type": "object",
-        "required": ["kind", "body", "source", "status"],
+        "required": [
+          "kind",
+          "body",
+          "source",
+          "status"
+        ],
         "additionalProperties": false,
         "properties": {
           "kind": {
-            "enum": ["diet", "activity", "tests", "specialist", "appointment_prep", "prevention"]
+            "enum": [
+              "diet",
+              "activity",
+              "medicine",
+              "tests",
+              "specialist",
+              "appointment_prep",
+              "prevention",
+              "severity",
+              "when_to_seek_care"
+            ]
           },
-          "body": { "type": "string", "minLength": 10 },
-          "source": { "type": "string" },
-          "status": { "enum": ["draft", "in_review", "published"] }
+          "body": {
+            "type": "string",
+            "minLength": 10
+          },
+          "source": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "draft",
+              "in_review",
+              "published"
+            ]
+          }
         }
       }
     }

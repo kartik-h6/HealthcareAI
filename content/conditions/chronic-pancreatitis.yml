@@ -1,0 +1,66 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: chronic-pancreatitis
+name: Chronic Pancreatitis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: weight loss
+  weight: 0.95
+  source: src-v1-unsourced
+- term: upper abdominal pain
+  weight: 0.95
+  source: src-v1-unsourced
+- term: vomiting
+  weight: 0.78
+  source: src-v1-unsourced
+- term: diarrhea
+  weight: 0.76
+  source: src-v1-unsourced
+- term: nausea
+  weight: 0.76
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.71
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Small frequent meals; lean protein; nutrient-dense foods; complex carbohydrates;
+    prescribed pancreatic enzymes with meals. Avoid: Alcohol; smoking; very high-fat meals; large meals.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming; cycling; gentle strength training; stretching. Suggested duration:
+    20-30 minutes, 3-5 days/week; avoid activities that worsen abdominal pain.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Pain-management medicines; pancreatic enzyme replacement; treatment of diabetes or
+    other complications when needed. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Fecal Elastase; Serum Glucose; HbA1c; Liver Function Tests; Nutritional
+    Blood Tests; Pancreatic Function Testing.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; chronic disease can cause pain and pancreatic dysfunction.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid alcohol; Do not smoke; Follow medical treatment for underlying causes.
+  source: src-v1-unsourced
+  status: draft

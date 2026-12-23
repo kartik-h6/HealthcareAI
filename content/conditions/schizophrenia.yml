@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: schizophrenia
+name: Schizophrenia
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: difficulty concentrating
+  weight: 0.95
+  source: src-v1-unsourced
+- term: hallucinations
+  weight: 0.94
+  source: src-v1-unsourced
+- term: mood swings
+  weight: 0.79
+  source: src-v1-unsourced
+- term: irritability
+  weight: 0.74
+  source: src-v1-unsourced
+- term: depression
+  weight: 0.74
+  source: src-v1-unsourced
+- term: insomnia
+  weight: 0.72
+  source: src-v1-unsourced
+- term: anxiety
+  weight: 0.7
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; lean protein; nuts; healthy fats; adequate
+    water. Avoid: Excessive alcohol; highly processed foods; excessive sugary foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; swimming; light strength training; stretching. Suggested duration:
+    20-30 minutes, 3-5 days/week.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Antipsychotic medicines; long-acting injectable treatment when appropriate; psychosocial
+    treatment. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Psychiatrist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; Metabolic Panel; Thyroid Function Tests;
+    Vitamin B12; Toxicology Screening when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; requires ongoing specialist care.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Seek early professional support for concerning symptoms; Avoid recreational drugs; Maintain regular
+    mental-health follow-up.
+  source: src-v1-unsourced
+  status: draft

@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: pneumonia
+name: Pneumonia
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: productive cough
+  weight: 0.96
+  source: src-v1-unsourced
+- term: shortness of breath
+  weight: 0.96
+  source: src-v1-unsourced
+- term: fever
+  weight: 0.95
+  source: src-v1-unsourced
+- term: chest pain
+  weight: 0.77
+  source: src-v1-unsourced
+- term: rapid breathing
+  weight: 0.75
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+- term: chills
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Soups; fruits; vegetables; whole grains; lean protein; adequate fluids; nutritious
+    small meals. Avoid: Alcohol; smoking; highly processed foods; inadequate fluid intake.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Gentle walking; breathing exercises; light stretching during recovery. Suggested duration:
+    5-15 minutes initially; gradually increase as recovery allows.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Antibiotics for bacterial pneumonia when indicated; supportive treatment. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Pulmonologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; CRP; Blood Culture; Sputum Culture; Oxygen
+    Saturation; Chest X-ray.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; severe cases can cause respiratory failure.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain good hand hygiene; Keep vaccinations up to date; Avoid smoking.
+  source: src-v1-unsourced
+  status: draft

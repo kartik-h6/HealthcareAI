@@ -1,0 +1,65 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: osteoarthritis
+name: Osteoarthritis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: joint stiffness
+  weight: 0.95
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.95
+  source: src-v1-unsourced
+- term: difficulty walking
+  weight: 0.77
+  source: src-v1-unsourced
+- term: back pain
+  weight: 0.75
+  source: src-v1-unsourced
+- term: knee pain
+  weight: 0.75
+  source: src-v1-unsourced
+- term: hip pain
+  weight: 0.74
+  source: src-v1-unsourced
+- term: muscle weakness
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; fish; nuts; legumes; lean protein; adequate water.
+    Avoid: Excessive processed foods; excessive sugary foods; excessive alcohol.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming; cycling; strength training; range-of-motion exercises. Suggested
+    duration: 30 minutes, most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Topical or oral pain-relief medicines; other symptom-management treatments. Type: Prescription/OTC.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Orthopedic Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count when indicated; ESR; CRP; Rheumatoid Factor
+    when required; Joint Fluid Analysis when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Moderate; can cause chronic pain and disability.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a healthy weight; Exercise regularly; Protect joints from excessive strain.
+  source: src-v1-unsourced
+  status: draft

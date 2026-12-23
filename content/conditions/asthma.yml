@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: asthma
+name: Asthma
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: wheezing
+  weight: 0.96
+  source: src-v1-unsourced
+- term: shortness of breath
+  weight: 0.95
+  source: src-v1-unsourced
+- term: dry cough
+  weight: 0.77
+  source: src-v1-unsourced
+- term: difficulty breathing
+  weight: 0.77
+  source: src-v1-unsourced
+- term: chest tightness
+  weight: 0.74
+  source: src-v1-unsourced
+- term: rapid breathing
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Fruits; vegetables; whole grains; fish; nuts; adequate water; balanced meals. Avoid:
+    Smoking exposure; excessive processed foods; foods that individually trigger symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming; cycling; breathing exercises; gentle stretching. Suggested duration:
+    20-30 minutes, most days; adjust according to symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Inhaled corticosteroids; bronchodilators; combination inhalers. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Pulmonologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Spirometry; Peak Expiratory Flow; Bronchodilator Test; Allergy
+    Tests; FeNO Test when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate; severe attacks can be life-threatening.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid known triggers; Do not smoke or inhale tobacco smoke; Follow the prescribed asthma action
+    plan.
+  source: src-v1-unsourced
+  status: draft

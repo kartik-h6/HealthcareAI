@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: leukemia
+name: Leukemia
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: fever
+  weight: 0.95
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.94
+  source: src-v1-unsourced
+- term: easy bruising
+  weight: 0.78
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.77
+  source: src-v1-unsourced
+- term: bone pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: swollen lymph nodes
+  weight: 0.74
+  source: src-v1-unsourced
+- term: night sweats
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Adequate protein; cooked vegetables and fruits when advised; whole grains; nutrient-dense
+    foods; adequate fluids. Avoid: Unpasteurized or unsafe foods when infection risk is high; raw foods
+    when medically restricted; alcohol.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Gentle walking; stretching; light mobility exercises when medically cleared. Suggested
+    duration: 5-20 minutes, according to blood counts and medical advice.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Chemotherapy; targeted therapy; immunotherapy; stem-cell transplantation in selected
+    cases. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Hematologist / Oncologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; Peripheral Blood Smear; Bone Marrow Aspiration;
+    Bone Marrow Biopsy; Flow Cytometry; Cytogenetic Tests.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Critical; requires specialized medical treatment.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid unnecessary exposure to harmful chemicals and radiation; Maintain regular medical care;
+    Report persistent unexplained symptoms promptly.
+  source: src-v1-unsourced
+  status: draft

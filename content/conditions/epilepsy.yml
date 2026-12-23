@@ -1,0 +1,60 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: epilepsy
+name: Epilepsy
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: seizures
+  weight: 0.96
+  source: src-v1-unsourced
+- term: loss of consciousness
+  weight: 0.77
+  source: src-v1-unsourced
+- term: confusion
+  weight: 0.74
+  source: src-v1-unsourced
+- term: muscle spasms
+  weight: 0.74
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.7
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Balanced diet; vegetables; fruits; whole grains; lean protein; regular meals. Avoid:
+    Excessive alcohol; missed meals; ketogenic diet without specialist supervision.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming with supervision; cycling; stretching; light strength training. Suggested
+    duration: 20-30 minutes, 3-5 days/week; use appropriate safety precautions.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Antiseizure medicines selected according to seizure type and individual clinical needs.
+    Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Neurologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Electroencephalogram (EEG); Brain MRI; CT Brain when indicated;
+    Electrolytes; Blood Glucose; Toxicology when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; uncontrolled seizures can cause serious complications.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Take prescribed medicines consistently; Maintain regular sleep; Avoid known seizure triggers.
+  source: src-v1-unsourced
+  status: draft

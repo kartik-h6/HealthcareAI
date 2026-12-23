@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: arrhythmia
+name: Arrhythmia
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: rapid heartbeat
+  weight: 0.94
+  source: src-v1-unsourced
+- term: palpitations
+  weight: 0.94
+  source: src-v1-unsourced
+- term: loss of consciousness
+  weight: 0.77
+  source: src-v1-unsourced
+- term: chest pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: dizziness
+  weight: 0.76
+  source: src-v1-unsourced
+- term: shortness of breath
+  weight: 0.76
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; lean protein; fish; nuts; adequate water. Avoid:
+    Excessive caffeine; energy drinks; excessive alcohol; stimulants that trigger symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; light cycling; swimming; stretching. Suggested duration: 20-30 minutes, as
+    medically advised; avoid activities that trigger symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Antiarrhythmic medicines; rate-control medicines; anticoagulation for selected conditions.
+    Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Cardiologist / Electrophysiologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: ECG; Holter Monitoring; Electrolytes; Thyroid Function Tests;
+    Echocardiogram; Cardiac Enzymes when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Variable; some types are mild while others can be life-threatening.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Control cardiovascular risk factors; Limit excessive alcohol and stimulants; Attend medical evaluation
+    for persistent palpitations.
+  source: src-v1-unsourced
+  status: draft

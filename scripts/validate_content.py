@@ -20,6 +20,11 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 TARGET_CONDITIONS = 25
 
+ALLOWED_KINDS = (
+    "diet", "activity", "medicine", "tests", "specialist",
+    "appointment_prep", "prevention", "severity", "when_to_seek_care",
+)
+
 # A dose is never allowed to reach a patient, in any form. This is a coarse
 # net, not a parser: it catches the obvious shapes so a human catches the rest.
 DOSE_PATTERNS = [
@@ -90,7 +95,7 @@ def validate_condition(report: Report, registry: dict[str, dict], path: Path) ->
     data = yaml.safe_load(path.read_text(encoding="utf-8"))
     if not isinstance(data, dict):
         report.error(where, "file is not a mapping")
-        return {"status": "invalid", "blocks": 0, "sourced": 0}
+        return {"status": "invalid", "blocks": 0, "sourced": 0, "verified": 0}
 
     for field in ("slug", "name", "body_system", "status"):
         if not data.get(field):
@@ -109,18 +114,19 @@ def validate_condition(report: Report, registry: dict[str, dict], path: Path) ->
 
     blocks = data.get("content") or []
     sourced = 0
+    verified = 0
     for i, block in enumerate(blocks):
         bwhere = f"{where} content[{i}]"
         check_source(report, registry, block.get("source"), bwhere, published)
         if block.get("source") and block["source"] in registry:
             sourced += 1
+            if not registry[block["source"]].get("placeholder"):
+                verified += 1
         body = block.get("body") or ""
         check_dose_free(report, body, bwhere)
         if published and block.get("status") != "published":
             report.error(bwhere, "condition is published but this block is not")
-        if block.get("kind") not in (
-            "diet", "activity", "tests", "specialist", "appointment_prep", "prevention",
-        ):
+        if block.get("kind") not in ALLOWED_KINDS:
             report.error(bwhere, f"unknown content kind {block.get('kind')!r}")
 
     for i, symptom in enumerate(data.get("symptoms") or []):
@@ -132,7 +138,7 @@ def validate_condition(report: Report, registry: dict[str, dict], path: Path) ->
         if not flag.get("protocol_ref"):
             report.error(fwhere, "red flag has no protocol_ref — rules must be traceable")
 
-    return {"status": status, "blocks": len(blocks), "sourced": sourced}
+    return {"status": status, "blocks": len(blocks), "sourced": sourced, "verified": verified}
 
 
 def main() -> int:
@@ -144,18 +150,23 @@ def main() -> int:
     results = [validate_condition(report, registry, p) for p in files]
 
     published = [r for r in results if r["status"] == "published"]
+    drafts = [r for r in results if r["status"] == "draft"]
     total_blocks = sum(r["blocks"] for r in results)
     total_sourced = sum(r["sourced"] for r in results)
-    coverage = (100.0 * total_sourced / total_blocks) if total_blocks else 0.0
+    total_verified = sum(r["verified"] for r in results)
+    coverage = (100.0 * total_verified / total_blocks) if total_blocks else 0.0
 
     print("=" * 68)
     print("CONTENT VALIDATION")
     print("=" * 68)
     print(f"  sources registered      : {len(registry)}")
     print(f"  condition files         : {len(files)}  (target {TARGET_CONDITIONS})")
+    print(f"  draft conditions        : {len(drafts)}")
     print(f"  published conditions    : {len(published)}")
     print(f"  content blocks          : {total_blocks}")
-    print(f"  blocks with a source    : {total_sourced}  ({coverage:.0f}%)")
+    print(f"  blocks with a source id : {total_sourced}")
+    print("  blocks with a verified  ")
+    print(f"    (non-placeholder)     : {total_verified}  ({coverage:.0f}%)  <- the number that matters")
 
     if report.warnings:
         print("\nWARNINGS")

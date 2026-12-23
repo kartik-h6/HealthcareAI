@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: gallstones-cholelithiasis
+name: Gallstones (Cholelithiasis)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: nausea
+  weight: 0.94
+  source: src-v1-unsourced
+- term: upper abdominal pain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: vomiting
+  weight: 0.79
+  source: src-v1-unsourced
+- term: indigestion
+  weight: 0.76
+  source: src-v1-unsourced
+- term: abdominal tenderness
+  weight: 0.76
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.76
+  source: src-v1-unsourced
+- term: bloating
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; lean protein; low-fat dairy; small balanced meals.
+    Avoid: Fried foods; very fatty meals; processed meats; excessive saturated fat.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; swimming; stretching; moderate aerobic exercise. Suggested duration:
+    30 minutes, most days; avoid exercise that worsens severe abdominal pain.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Pain-relief medicines; treatment of complications; surgical removal of the gallbladder
+    when indicated. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist / General Surgeon.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Liver Function Tests; Bilirubin; Complete Blood Count; Amylase/Lipase
+    when pancreatitis is suspected.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Moderate; complications can become serious.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a healthy weight; Avoid rapid weight loss; Follow a balanced diet with appropriate dietary
+    fat.
+  source: src-v1-unsourced
+  status: draft

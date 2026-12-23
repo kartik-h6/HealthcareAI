@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: cellulitis
+name: Cellulitis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: red skin
+  weight: 0.96
+  source: src-v1-unsourced
+- term: skin rash
+  weight: 0.95
+  source: src-v1-unsourced
+- term: fever
+  weight: 0.78
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+- term: skin ulcers
+  weight: 0.75
+  source: src-v1-unsourced
+- term: swollen lymph nodes
+  weight: 0.75
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Protein-rich foods; fruits; vegetables; whole grains; adequate calories; adequate
+    fluids. Avoid: Alcohol; highly processed foods; inadequate nutrition.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Rest affected area during acute infection; gentle movement after improvement. Suggested
+    duration: Follow medical advice; gradual activity after infection improves.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Appropriate antibiotics based on infection severity and clinical assessment. Type:
+    Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Dermatologist / General Physician.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; CRP; Blood Culture in severe cases; Wound
+    Culture when indicated; Blood Glucose.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; severe infection can progress to sepsis.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Clean and protect skin wounds; Treat skin infections promptly; Maintain good skin hygiene.
+  source: src-v1-unsourced
+  status: draft

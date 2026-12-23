@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: hemophilia
+name: Hemophilia
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: excessive bleeding
+  weight: 0.94
+  source: src-v1-unsourced
+- term: easy bruising
+  weight: 0.93
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: joint swelling
+  weight: 0.75
+  source: src-v1-unsourced
+- term: bleeding gums
+  weight: 0.74
+  source: src-v1-unsourced
+- term: blood in urine
+  weight: 0.74
+  source: src-v1-unsourced
+- term: blood in stool
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Lean protein; vegetables; fruits; whole grains; calcium-rich foods; balanced meals;
+    adequate water. Avoid: Excessive alcohol; crash diets; highly processed foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Swimming; walking; cycling; low-impact strengthening; stretching. Suggested duration:
+    20-30 minutes, 3-5 days/week; avoid high-impact contact sports.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Clotting-factor replacement; other bleeding-prevention medicines depending on hemophilia
+    type. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Hematologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: PT; aPTT; Factor VIII Assay; Factor IX Assay; Mixing Study; Inhibitor
+    Testing.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; severe bleeding can be life-threatening.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Use appropriate injury-prevention measures; Avoid medicines that increase bleeding unless prescribed;
+    Maintain regular hematology care.
+  source: src-v1-unsourced
+  status: draft

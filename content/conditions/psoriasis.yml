@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: psoriasis
+name: Psoriasis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: red skin
+  weight: 0.97
+  source: src-v1-unsourced
+- term: psoriasis like plaques
+  weight: 0.96
+  source: src-v1-unsourced
+- term: peeling skin
+  weight: 0.77
+  source: src-v1-unsourced
+- term: dry skin patch
+  weight: 0.76
+  source: src-v1-unsourced
+- term: itching
+  weight: 0.75
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; fatty fish; nuts; legumes; healthy fats. Avoid:
+    Excessive alcohol; highly processed foods; excessive sugary foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming; cycling; yoga; light strength training. Suggested duration: 30 minutes,
+    most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Topical corticosteroids; vitamin-D analogues; phototherapy; systemic or biologic medicines
+    for appropriate cases. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Dermatologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count when indicated; Liver Function Tests before
+    selected treatments; Kidney Function Tests before selected treatments; Biopsy when diagnosis is uncertain.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; severe disease may affect joints and overall health.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid known triggers; Do not smoke; Maintain a healthy weight and lifestyle.
+  source: src-v1-unsourced
+  status: draft

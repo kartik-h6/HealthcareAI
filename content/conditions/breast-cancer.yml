@@ -1,0 +1,64 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: breast-cancer
+name: Breast Cancer
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: breast lump
+  weight: 0.95
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.78
+  source: src-v1-unsourced
+- term: nipple discharge
+  weight: 0.77
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.77
+  source: src-v1-unsourced
+- term: breast pain
+  weight: 0.75
+  source: src-v1-unsourced
+- term: swollen lymph nodes
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fish; lean protein; nuts; healthy fats.
+    Avoid: Excessive alcohol; highly processed foods; excessive processed meat.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; stretching; resistance training; mobility exercises. Suggested duration:
+    20-30 minutes, 3-5 days/week, according to treatment tolerance.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Surgery; chemotherapy; hormone therapy; targeted therapy; immunotherapy depending on
+    cancer type. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Oncologist / Breast Surgeon.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Mammography; Breast Ultrasound; Core Needle Biopsy; Histopathology;
+    ER/PR Testing; HER2 Testing.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Critical; severity depends on stage and spread.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Attend recommended breast screening; Know and report unusual breast changes; Maintain a healthy
+    lifestyle.
+  source: src-v1-unsourced
+  status: draft

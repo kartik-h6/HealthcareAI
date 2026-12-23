@@ -1,0 +1,66 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: chronic-sinusitis
+name: Chronic Sinusitis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: headache
+  weight: 0.96
+  source: src-v1-unsourced
+- term: nasal congestion
+  weight: 0.94
+  source: src-v1-unsourced
+- term: bad breath
+  weight: 0.76
+  source: src-v1-unsourced
+- term: runny nose
+  weight: 0.76
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+- term: difficulty breathing
+  weight: 0.75
+  source: src-v1-unsourced
+- term: loss of smell
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Fruits; vegetables; whole grains; lean protein; fish; adequate fluids. Avoid: Smoking;
+    excessive alcohol; highly processed foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; stretching; gentle yoga; breathing exercises. Suggested duration:
+    20-30 minutes, most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Saline nasal irrigation; intranasal corticosteroids; treatment of underlying allergies
+    or infection when indicated. Type: Prescription/OTC.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: ENT Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count when indicated; Allergy Testing; Nasal Culture
+    when infection is suspected.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Moderate; persistent symptoms may affect quality of life.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Manage allergies; Avoid smoking and environmental irritants; Maintain appropriate nasal hygiene.
+  source: src-v1-unsourced
+  status: draft

@@ -1,0 +1,60 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: hypertension
+name: Hypertension
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: high blood pressure
+  weight: 0.94
+  source: src-v1-unsourced
+- term: dizziness
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.74
+  source: src-v1-unsourced
+- term: headache
+  weight: 0.73
+  source: src-v1-unsourced
+- term: blurred vision
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; low-fat dairy; nuts; seeds; potassium-rich
+    foods when medically appropriate. Avoid: Excess salt; pickles; processed meats; packaged snacks; high-sodium
+    foods; excessive alcohol.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Brisk walking; cycling; swimming; light strength training; yoga. Suggested duration:
+    30-45 minutes, most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: ACE inhibitors; ARBs; calcium-channel blockers; thiazide-type diuretics. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Cardiologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Blood Pressure Measurement; Kidney Function Tests; Electrolytes;
+    Blood Glucose; Lipid Profile; Urinalysis.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate; can become serious when uncontrolled.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Reduce salt intake; Exercise regularly; Maintain a healthy weight.
+  source: src-v1-unsourced
+  status: draft

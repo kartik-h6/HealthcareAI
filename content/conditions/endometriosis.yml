@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: endometriosis
+name: Endometriosis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: pelvic pain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: painful periods
+  weight: 0.94
+  source: src-v1-unsourced
+- term: abdominal pain
+  weight: 0.77
+  source: src-v1-unsourced
+- term: pain during intercourse
+  weight: 0.76
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.74
+  source: src-v1-unsourced
+- term: heavy menstrual bleeding
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fatty fish; nuts; iron-rich foods. Avoid:
+    Excessive alcohol; highly processed foods; excessive saturated fat.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming; gentle yoga; stretching; low-impact cycling. Suggested duration:
+    20-30 minutes, 3-5 days/week, as tolerated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: NSAIDs for pain; hormonal therapies; other specialist treatments. Type: Prescription/OTC.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gynecologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count when indicated; CA-125 when selected; Pregnancy
+    Test; Other tests based on clinical evaluation.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; can cause chronic pain and infertility.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Attend regular gynecological checkups; Maintain regular physical activity; Seek evaluation for
+    persistent pelvic pain.
+  source: src-v1-unsourced
+  status: draft

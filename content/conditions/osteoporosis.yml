@@ -1,0 +1,61 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: osteoporosis
+name: Osteoporosis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: bone pain
+  weight: 0.95
+  source: src-v1-unsourced
+- term: muscle weakness
+  weight: 0.8
+  source: src-v1-unsourced
+- term: back pain
+  weight: 0.77
+  source: src-v1-unsourced
+- term: neck pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: difficulty walking
+  weight: 0.76
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Milk; yogurt; fortified alternatives; leafy vegetables; beans; fish; calcium-rich
+    foods; vitamin-D-fortified foods. Avoid: Excessive alcohol; excessive salt; inadequate calcium and
+    vitamin D.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; weight-bearing exercise; resistance training; balance exercises. Suggested
+    duration: 30 minutes, most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Bisphosphonates; denosumab; anabolic bone medicines; calcium/vitamin D when indicated.
+    Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Endocrinologist / Orthopedic Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Bone Mineral Density (DXA); Serum Calcium; Vitamin D; Phosphate;
+    ALP; Thyroid Function Tests when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate; fractures can cause significant disability.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Ensure adequate calcium and vitamin D; Perform weight-bearing exercise; Prevent falls.
+  source: src-v1-unsourced
+  status: draft

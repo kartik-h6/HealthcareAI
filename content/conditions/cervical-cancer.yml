@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: cervical-cancer
+name: Cervical Cancer
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: abnormal vaginal bleeding
+  weight: 0.95
+  source: src-v1-unsourced
+- term: pelvic pain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.76
+  source: src-v1-unsourced
+- term: vaginal discharge
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.74
+  source: src-v1-unsourced
+- term: pain during intercourse
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Lean protein; vegetables; fruits; whole grains; legumes; adequate calories and fluids.
+    Avoid: Alcohol; smoking; highly processed foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; gentle stretching; light strengthening during treatment and recovery. Suggested
+    duration: 10-30 minutes, gradually increased according to medical advice.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Surgery; radiotherapy; chemotherapy; targeted or immunotherapy according to cancer
+    stage. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gynecologic Oncologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: HPV Test; Pap Smear; Cervical Biopsy; Colposcopy; Complete Blood
+    Count; Imaging for staging.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Critical; requires specialist evaluation and treatment.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Attend recommended cervical screening; Get HPV vaccination when eligible; Avoid smoking.
+  source: src-v1-unsourced
+  status: draft

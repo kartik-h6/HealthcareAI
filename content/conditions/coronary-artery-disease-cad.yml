@@ -1,0 +1,66 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: coronary-artery-disease-cad
+name: Coronary Artery Disease (CAD)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: shortness of breath
+  weight: 0.96
+  source: src-v1-unsourced
+- term: chest pain
+  weight: 0.95
+  source: src-v1-unsourced
+- term: rapid heartbeat
+  weight: 0.77
+  source: src-v1-unsourced
+- term: exercise intolerance
+  weight: 0.77
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.77
+  source: src-v1-unsourced
+- term: palpitations
+  weight: 0.76
+  source: src-v1-unsourced
+- term: dizziness
+  weight: 0.75
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fish; nuts; olive oil; lean protein.
+    Avoid: Excess salt; processed meats; trans fats; excessive saturated fat; excessive alcohol.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; swimming; cardiac rehabilitation; light resistance training. Suggested
+    duration: 30 minutes, 5 days/week under medical guidance.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Statins; antiplatelet medicines; blood-pressure medicines; anti-anginal medicines when
+    prescribed. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Cardiologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: ECG; Lipid Profile; Blood Glucose; HbA1c; Troponin for acute
+    symptoms; Stress Test; Coronary CT Angiography when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Critical; can lead to heart attack and heart failure.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Do not smoke; Control blood pressure and cholesterol; Exercise regularly.
+  source: src-v1-unsourced
+  status: draft

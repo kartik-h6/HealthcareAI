@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: irritable-bowel-syndrome-ibs
+name: Irritable Bowel Syndrome (IBS)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: bloating
+  weight: 0.95
+  source: src-v1-unsourced
+- term: abdominal pain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: stomach cramps
+  weight: 0.79
+  source: src-v1-unsourced
+- term: difficulty digesting food
+  weight: 0.76
+  source: src-v1-unsourced
+- term: diarrhea
+  weight: 0.74
+  source: src-v1-unsourced
+- term: constipation
+  weight: 0.74
+  source: src-v1-unsourced
+- term: gas
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Oats; rice; bananas; tolerated vegetables; lean protein; soluble fiber; adequate
+    water. Avoid: Personal trigger foods; excessive fatty foods; excessive caffeine; foods that worsen
+    individual symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; yoga; stretching; relaxation exercises. Suggested duration: 20-30
+    minutes, most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Symptom-specific medicines for diarrhea, constipation, abdominal pain, or bloating.
+    Type: Prescription/OTC.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; CRP; ESR; Stool Tests; Celiac Disease Testing
+    when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; chronic symptoms may affect quality of life.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Identify and avoid personal food triggers; Manage stress; Maintain regular physical activity.
+  source: src-v1-unsourced
+  status: draft

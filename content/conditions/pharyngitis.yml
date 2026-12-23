@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: pharyngitis
+name: Pharyngitis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: sore throat
+  weight: 0.95
+  source: src-v1-unsourced
+- term: fever
+  weight: 0.94
+  source: src-v1-unsourced
+- term: difficulty swallowing
+  weight: 0.78
+  source: src-v1-unsourced
+- term: hoarseness
+  weight: 0.76
+  source: src-v1-unsourced
+- term: swollen lymph nodes
+  weight: 0.75
+  source: src-v1-unsourced
+- term: headache
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Warm fluids; soups; soft foods; yogurt if tolerated; fruits; adequate water; balanced
+    meals. Avoid: Alcohol; smoking; very spicy foods; irritating beverages.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Rest during acute illness; gentle walking after recovery; stretching. Suggested duration:
+    10-20 minutes after symptoms improve.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Pain-relief medicines; antibiotics when bacterial infection is confirmed or strongly
+    suspected. Type: OTC/Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: ENT Specialist / General Physician.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Rapid Strep Test; Throat Culture; Complete Blood Count when indicated;
+    Monospot/EBV Testing when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; some bacterial infections can cause complications.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Wash hands regularly; Avoid close contact with people who have respiratory infections; Avoid sharing
+    drinking utensils.
+  source: src-v1-unsourced
+  status: draft

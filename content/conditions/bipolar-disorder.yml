@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: bipolar-disorder
+name: Bipolar Disorder
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: mood swings
+  weight: 0.95
+  source: src-v1-unsourced
+- term: irritability
+  weight: 0.92
+  source: src-v1-unsourced
+- term: depression
+  weight: 0.75
+  source: src-v1-unsourced
+- term: hallucinations
+  weight: 0.74
+  source: src-v1-unsourced
+- term: difficulty concentrating
+  weight: 0.74
+  source: src-v1-unsourced
+- term: insomnia
+  weight: 0.73
+  source: src-v1-unsourced
+- term: anxiety
+  weight: 0.72
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; lean protein; fish; nuts; regular balanced meals;
+    adequate water. Avoid: Excessive alcohol; recreational drugs; excessive caffeine; highly processed
+    foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; swimming; strength training; yoga. Suggested duration: 30 minutes,
+    3-5 days/week; maintain a regular routine.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Mood stabilizers; selected antipsychotic medicines; other treatments according to mood
+    episode. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Psychiatrist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Thyroid Function Tests; Complete Blood Count; Metabolic Panel;
+    Toxicology Screening when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; severe mood episodes may require urgent treatment.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a regular sleep schedule; Avoid alcohol and recreational drugs; Continue prescribed treatment
+    and regular psychiatric care.
+  source: src-v1-unsourced
+  status: draft

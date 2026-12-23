@@ -1,0 +1,62 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: conjunctivitis
+name: Conjunctivitis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: red eyes
+  weight: 0.96
+  source: src-v1-unsourced
+- term: watery eyes
+  weight: 0.95
+  source: src-v1-unsourced
+- term: itching
+  weight: 0.76
+  source: src-v1-unsourced
+- term: light sensitivity
+  weight: 0.76
+  source: src-v1-unsourced
+- term: blurred vision
+  weight: 0.75
+  source: src-v1-unsourced
+- term: eye discharge
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Fruits; vegetables; whole grains; lean protein; adequate water; balanced meals.
+    Avoid: Excessive alcohol; highly processed foods; inadequate hydration.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; gentle cycling; stretching. Suggested duration: 20-30 minutes, as tolerated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Lubricating eye drops; antibiotic eye treatment for selected bacterial cases; allergy
+    treatment when appropriate. Type: OTC/Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Ophthalmologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Conjunctival Swab; Bacterial Culture; Viral Testing when indicated;
+    Allergy Testing for recurrent allergic symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild; some infections can cause serious eye complications.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Wash hands frequently; Avoid touching or rubbing the eyes; Do not share towels or eye cosmetics.
+  source: src-v1-unsourced
+  status: draft

@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: laryngitis
+name: Laryngitis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: voice loss
+  weight: 0.95
+  source: src-v1-unsourced
+- term: hoarseness
+  weight: 0.93
+  source: src-v1-unsourced
+- term: sore throat
+  weight: 0.76
+  source: src-v1-unsourced
+- term: dry cough
+  weight: 0.76
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+- term: difficulty swallowing
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Warm fluids; soups; fruits; vegetables; soft nutritious foods; adequate water. Avoid:
+    Alcohol; smoking; excessive caffeine; very spicy foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; gentle stretching; light yoga. Suggested duration: 20-30 minutes, as tolerated;
+    avoid strenuous exercise when acutely ill.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Voice rest; hydration; treatment of underlying cause; medicines only when clinically
+    indicated. Type: Supportive/Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: ENT Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Laryngoscopy when persistent; Throat Culture when infection suspected;
+    Complete Blood Count when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; persistent symptoms require evaluation.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid smoking; Avoid excessive voice strain; Treat respiratory and reflux conditions appropriately.
+  source: src-v1-unsourced
+  status: draft

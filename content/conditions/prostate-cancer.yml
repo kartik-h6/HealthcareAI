@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: prostate-cancer
+name: Prostate Cancer
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: difficulty urinating
+  weight: 0.95
+  source: src-v1-unsourced
+- term: back pain
+  weight: 0.78
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.76
+  source: src-v1-unsourced
+- term: frequent urination
+  weight: 0.74
+  source: src-v1-unsourced
+- term: pelvic pain
+  weight: 0.73
+  source: src-v1-unsourced
+- term: blood in urine
+  weight: 0.72
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fish; nuts; healthy fats. Avoid: Excessive
+    processed meat; excessive saturated fat; excessive alcohol.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; strength training; stretching; pelvic-floor exercises when advised.
+    Suggested duration: 30 minutes, 3-5 days/week.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Active surveillance or surgery; hormone therapy; radiation; chemotherapy or other treatment
+    according to stage. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Urologist / Oncologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: PSA; Free PSA when indicated; Urinalysis; Creatinine; Prostate
+    Biopsy; Histopathology.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; severity depends on stage and spread.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Attend age-appropriate medical screening; Maintain a healthy weight; Exercise regularly.
+  source: src-v1-unsourced
+  status: draft

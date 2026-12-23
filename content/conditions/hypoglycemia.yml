@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: hypoglycemia
+name: Hypoglycemia
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: excessive sweating
+  weight: 0.95
+  source: src-v1-unsourced
+- term: dizziness
+  weight: 0.94
+  source: src-v1-unsourced
+- term: rapid heartbeat
+  weight: 0.78
+  source: src-v1-unsourced
+- term: loss of consciousness
+  weight: 0.78
+  source: src-v1-unsourced
+- term: weakness
+  weight: 0.75
+  source: src-v1-unsourced
+- term: headache
+  weight: 0.74
+  source: src-v1-unsourced
+- term: confusion
+  weight: 0.72
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Regular balanced meals; whole grains; vegetables; lean protein; healthy snacks;
+    fruit; fast-acting carbohydrate when advised. Avoid: Skipping meals; excessive alcohol; large amounts
+    of sugary foods without balanced nutrition.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; swimming; strength training; stretching. Suggested duration: 30 minutes,
+    most days; monitor glucose and follow exercise safety advice.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Fast-acting glucose for conscious patients; glucagon for severe episodes when prescribed.
+    Type: OTC/Prescription/Emergency.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Endocrinologist / Emergency Medicine Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Blood Glucose; Electrolytes; Insulin; C-Peptide; Beta-Hydroxybutyrate;
+    Cortisol when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; severe low blood sugar can cause seizures or unconsciousness.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Follow diabetes medication instructions carefully; Eat regular balanced meals; Monitor blood glucose
+    when advised.
+  source: src-v1-unsourced
+  status: draft

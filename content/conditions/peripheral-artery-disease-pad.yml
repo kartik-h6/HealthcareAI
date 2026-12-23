@@ -1,0 +1,66 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: peripheral-artery-disease-pad
+name: Peripheral Artery Disease (PAD)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: difficulty walking
+  weight: 0.96
+  source: src-v1-unsourced
+- term: leg cramps
+  weight: 0.94
+  source: src-v1-unsourced
+- term: persistent pain
+  weight: 0.81
+  source: src-v1-unsourced
+- term: muscle pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: cold feet
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.73
+  source: src-v1-unsourced
+- term: leg swelling
+  weight: 0.69
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fish; nuts; healthy oils; lean protein.
+    Avoid: Smoking; excess salt; processed meats; trans fats; excessive saturated fat.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Supervised walking; cycling; leg strengthening; stretching. Suggested duration: 30-45
+    minutes, several days/week; walking intervals as tolerated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Antiplatelet medicines; statins; blood-pressure treatment; medicines for walking-related
+    symptoms when indicated. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Vascular Specialist / Cardiologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Ankle-Brachial Index; Doppler Ultrasound; Lipid Profile; Blood
+    Glucose; HbA1c; CT/MR Angiography when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; severe disease can threaten limb and cardiovascular health.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Do not smoke; Control diabetes and cholesterol; Exercise regularly.
+  source: src-v1-unsourced
+  status: draft

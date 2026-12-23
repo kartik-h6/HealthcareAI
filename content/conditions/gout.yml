@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: gout
+name: Gout
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: joint pain
+  weight: 0.96
+  source: src-v1-unsourced
+- term: joint swelling
+  weight: 0.94
+  source: src-v1-unsourced
+- term: knee pain
+  weight: 0.78
+  source: src-v1-unsourced
+- term: difficulty walking
+  weight: 0.73
+  source: src-v1-unsourced
+- term: red skin
+  weight: 0.73
+  source: src-v1-unsourced
+- term: ankle pain
+  weight: 0.72
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Water; vegetables; whole grains; low-fat dairy; moderate lean protein. Avoid: Organ
+    meats; excessive red meat; shellfish; alcohol; sugary drinks; high-fructose foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; swimming; gentle stretching; low-impact exercise. Suggested duration:
+    20-30 minutes, 3-5 days/week; avoid intense activity during acute attacks.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: NSAIDs or other acute treatments; urate-lowering medicines such as allopurinol when
+    indicated. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Rheumatologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Serum Uric Acid; Joint Fluid Analysis; Complete Blood Count;
+    Kidney Function Tests; CRP when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Moderate; recurrent disease can damage joints and kidneys.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a healthy weight; Limit excessive alcohol; Stay adequately hydrated.
+  source: src-v1-unsourced
+  status: draft

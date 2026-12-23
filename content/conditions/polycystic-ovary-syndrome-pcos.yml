@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: polycystic-ovary-syndrome-pcos
+name: Polycystic Ovary Syndrome (PCOS)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: weight gain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: irregular periods
+  weight: 0.94
+  source: src-v1-unsourced
+- term: acne
+  weight: 0.8
+  source: src-v1-unsourced
+- term: hair loss
+  weight: 0.76
+  source: src-v1-unsourced
+- term: pelvic pain
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; whole grains; legumes; lean protein; nuts; healthy fats; low-glycemic
+    foods. Avoid: Sugary drinks; refined carbohydrates; highly processed foods; excessive added sugar.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Brisk walking; cycling; swimming; strength training; yoga. Suggested duration: 30-45
+    minutes, 5 days/week.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Hormonal treatment; metformin in selected patients; symptom-specific treatment. Type:
+    Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gynecologist / Endocrinologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Total Testosterone; Free Testosterone; DHEAS; LH; FSH; TSH; Prolactin;
+    HbA1c; Lipid Profile.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Moderate; long-term metabolic complications are possible.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a healthy weight; Exercise regularly; Attend regular gynecological checkups.
+  source: src-v1-unsourced
+  status: draft

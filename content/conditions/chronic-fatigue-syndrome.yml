@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: chronic-fatigue-syndrome
+name: Chronic Fatigue Syndrome
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: persistent fatigue
+  weight: 0.95
+  source: src-v1-unsourced
+- term: muscle pain
+  weight: 0.95
+  source: src-v1-unsourced
+- term: headache
+  weight: 0.76
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: difficulty concentrating
+  weight: 0.75
+  source: src-v1-unsourced
+- term: muscle weakness
+  weight: 0.74
+  source: src-v1-unsourced
+- term: insomnia
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Adequate calories; lean protein; vegetables; fruits; whole grains; healthy fats;
+    adequate water. Avoid: Skipping meals; excessive alcohol; highly processed foods; excessive caffeine.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Gentle stretching; slow walking; mobility exercises; activity pacing. Suggested duration:
+    5-15 minutes initially; increase only as tolerated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Symptom-specific treatment; no single medicine cures the condition; individualized
+    medical management. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Internal Medicine Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; ESR; CRP; Thyroid Function Tests; Liver
+    Function Tests; Kidney Function Tests; Ferritin; Vitamin B12.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; severity varies and may cause major activity limitations.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid overexertion; Maintain balanced activity and rest; Seek medical evaluation for persistent
+    unexplained fatigue.
+  source: src-v1-unsourced
+  status: draft

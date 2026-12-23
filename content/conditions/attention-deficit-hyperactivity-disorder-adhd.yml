@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: attention-deficit-hyperactivity-disorder-adhd
+name: Attention Deficit Hyperactivity Disorder (ADHD)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: difficulty concentrating
+  weight: 0.95
+  source: src-v1-unsourced
+- term: irritability
+  weight: 0.94
+  source: src-v1-unsourced
+- term: insomnia
+  weight: 0.78
+  source: src-v1-unsourced
+- term: mood swings
+  weight: 0.74
+  source: src-v1-unsourced
+- term: anxiety
+  weight: 0.73
+  source: src-v1-unsourced
+- term: headache
+  weight: 0.69
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; eggs; fish; lean protein; nuts; seeds; adequate
+    water. Avoid: Excessive sugary drinks; highly processed foods; excessive caffeine.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Running; cycling; swimming; sports; strength training. Suggested duration: 30-60 minutes,
+    most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Stimulant medicines; non-stimulant medicines; behavioral interventions. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Psychiatrist / Developmental Pediatrician.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count when indicated; Thyroid Function Tests when
+    indicated; Hearing and Vision Tests; Developmental Assessment.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; impact varies by individual.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain healthy sleep habits; Provide structured routines and support; Seek professional assessment
+    when persistent symptoms affect daily life.
+  source: src-v1-unsourced
+  status: draft

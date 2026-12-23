@@ -1,12 +1,17 @@
 # Source registry. Every claim in content/conditions/*.yml points at one of these.
 #
-# Required per source: id, title, publisher, year.
-# Set placeholder: true while the real reference has not been entered.
-# The validator blocks a placeholder source from backing a PUBLISHED claim.
-#
-# Nothing here yet. Add references as you source the first pilot conditions —
-# ICMR Standard Treatment Guidelines, WHO guidance, national programme
-# guidance (NPCDCS / NTEP / NVBDCP), BNF or the Indian Pharmacopoeia.
-# Do not invent a citation to make the validator pass. Leave it empty instead.
+# The single entry below is a placeholder: the earlier project recorded no
+# references, so nothing imported from it can be published. Add real references
+# here (ICMR STG, WHO, national programme guidance, BNF / IP) and repoint claims
+# at them one at a time. The validator blocks a published claim on a placeholder.
 
-sources: []
+sources:
+- id: src-v1-unsourced
+  title: Unverified — imported from the earlier project's dataset
+  publisher: No source recorded
+  edition: null
+  year: 2026
+  url: null
+  accessed_on: null
+  superseded: false
+  placeholder: true

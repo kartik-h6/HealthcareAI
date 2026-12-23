@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: colon-cancer
+name: Colon Cancer
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: change in bowel habits
+  weight: 0.96
+  source: src-v1-unsourced
+- term: blood in stool
+  weight: 0.95
+  source: src-v1-unsourced
+- term: abdominal pain
+  weight: 0.78
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.75
+  source: src-v1-unsourced
+- term: constipation
+  weight: 0.73
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.72
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; lean protein; adequate fluids. Avoid:
+    Processed meat; excessive red meat; excessive alcohol; highly processed foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; light cycling; stretching; strength training during recovery. Suggested duration:
+    15-30 minutes, gradually increased according to treatment tolerance.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Surgery; chemotherapy; targeted therapy; immunotherapy according to cancer type and
+    stage. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist / Oncologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; Fecal Occult Blood Test; FIT; Colonoscopy
+    Biopsy; CEA; Liver Function Tests.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Critical; severity depends on stage and spread.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Attend recommended colorectal screening; Eat a fiber-rich balanced diet; Avoid smoking and excessive
+    alcohol.
+  source: src-v1-unsourced
+  status: draft

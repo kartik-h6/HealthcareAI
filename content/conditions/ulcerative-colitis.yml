@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: ulcerative-colitis
+name: Ulcerative Colitis
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: abdominal pain
+  weight: 0.96
+  source: src-v1-unsourced
+- term: bloody diarrhea
+  weight: 0.93
+  source: src-v1-unsourced
+- term: stomach cramps
+  weight: 0.78
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.75
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.75
+  source: src-v1-unsourced
+- term: rectal bleeding
+  weight: 0.74
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.74
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.7
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Lean protein; rice; bananas; cooked vegetables during flares; adequate fluids; nutrient-dense
+    foods. Avoid: Alcohol; very spicy foods; greasy foods; individual trigger foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming; cycling; gentle stretching; light strength training. Suggested duration:
+    20-30 minutes, 3-5 days/week, as tolerated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Aminosalicylates; corticosteroids; immunomodulators; biologic therapies. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; CRP; ESR; Stool Calprotectin; Colonoscopy
+    Biopsy; Stool Infection Tests.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; severe flares can be dangerous.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Follow prescribed treatment; Avoid known personal triggers; Attend regular specialist checkups.
+  source: src-v1-unsourced
+  status: draft

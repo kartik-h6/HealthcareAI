@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: thalassemia
+name: Thalassemia
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: weakness
+  weight: 0.96
+  source: src-v1-unsourced
+- term: persistent fatigue
+  weight: 0.94
+  source: src-v1-unsourced
+- term: rapid heartbeat
+  weight: 0.79
+  source: src-v1-unsourced
+- term: pale skin
+  weight: 0.77
+  source: src-v1-unsourced
+- term: shortness of breath
+  weight: 0.75
+  source: src-v1-unsourced
+- term: bone pain
+  weight: 0.73
+  source: src-v1-unsourced
+- term: dizziness
+  weight: 0.72
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Balanced meals; lean protein; fruits; vegetables; whole grains; folate-rich foods;
+    adequate calories. Avoid: Iron supplements unless prescribed; excessive iron-fortified products when
+    medically restricted; excessive alcohol.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; light cycling; stretching; gentle strength training. Suggested duration: 20-30
+    minutes, 3-5 days/week, according to medical advice.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Blood transfusions; iron-chelation medicines; other specialist treatments depending
+    on disease type. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Hematologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; Hemoglobin Electrophoresis; Peripheral
+    Blood Smear; Iron Studies; Genetic Testing when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; severity depends on type.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Seek genetic counseling when appropriate; Attend regular blood monitoring; Follow specialist treatment
+    recommendations.
+  source: src-v1-unsourced
+  status: draft

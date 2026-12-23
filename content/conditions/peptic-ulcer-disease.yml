@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: peptic-ulcer-disease
+name: Peptic Ulcer Disease
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: heartburn
+  weight: 0.95
+  source: src-v1-unsourced
+- term: upper abdominal pain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: bloating
+  weight: 0.77
+  source: src-v1-unsourced
+- term: vomiting
+  weight: 0.76
+  source: src-v1-unsourced
+- term: indigestion
+  weight: 0.76
+  source: src-v1-unsourced
+- term: abdominal tenderness
+  weight: 0.75
+  source: src-v1-unsourced
+- term: nausea
+  weight: 0.73
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.72
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits as tolerated; whole grains; lean protein; balanced meals. Avoid:
+    Alcohol; smoking; unnecessary NSAIDs; foods that clearly worsen symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; gentle stretching; breathing exercises. Suggested duration: 20-30 minutes,
+    as tolerated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Acid suppression; H. pylori eradication therapy when indicated. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Gastroenterologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: H. pylori Test; Complete Blood Count; Stool Occult Blood Test;
+    Upper GI Endoscopy.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate; bleeding or perforation can be serious.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid unnecessary NSAIDs; Avoid smoking; Treat H. pylori infection when diagnosed.
+  source: src-v1-unsourced
+  status: draft

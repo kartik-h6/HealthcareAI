@@ -1,0 +1,64 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: glaucoma
+name: Glaucoma
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: blurred vision
+  weight: 0.95
+  source: src-v1-unsourced
+- term: eye pain
+  weight: 0.95
+  source: src-v1-unsourced
+- term: vision loss
+  weight: 0.78
+  source: src-v1-unsourced
+- term: nausea
+  weight: 0.77
+  source: src-v1-unsourced
+- term: headache
+  weight: 0.77
+  source: src-v1-unsourced
+- term: vomiting
+  weight: 0.75
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Leafy green vegetables; colorful fruits; whole grains; fish; nuts; balanced meals;
+    adequate hydration. Avoid: Smoking; excessive alcohol; excessive highly processed foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; moderate cycling; swimming; stretching; light strength training. Suggested
+    duration: 30 minutes, most days; follow ophthalmologist advice.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Prescription eye drops to lower eye pressure; laser treatment or surgery when required.
+    Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Ophthalmologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Intraocular Pressure; Visual Field Test; Optical Coherence Tomography;
+    Gonioscopy; Optic Nerve Examination.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; untreated disease can cause permanent vision loss.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Attend regular eye examinations; Know your family eye-health history; Follow treatment for conditions
+    that increase eye-pressure risk.
+  source: src-v1-unsourced
+  status: draft

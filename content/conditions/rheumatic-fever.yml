@@ -1,0 +1,69 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: rheumatic-fever
+name: Rheumatic Fever
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: joint pain
+  weight: 0.96
+  source: src-v1-unsourced
+- term: fever
+  weight: 0.94
+  source: src-v1-unsourced
+- term: chest pain
+  weight: 0.77
+  source: src-v1-unsourced
+- term: muscle pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+- term: rapid heartbeat
+  weight: 0.73
+  source: src-v1-unsourced
+- term: skin rash
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; lean protein; dairy or fortified alternatives;
+    adequate calories. Avoid: Excess sodium if heart complications are present; highly processed foods;
+    excessive alcohol.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Rest during acute illness; gentle walking and stretching after recovery; gradual aerobic
+    exercise. Suggested duration: Avoid strenuous activity during acute illness or active heart inflammation;
+    follow cardiology advice.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Antibiotic treatment; anti-inflammatory medicines; long-term secondary antibiotic prevention
+    when indicated. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Cardiologist / Infectious Disease Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: ASO Titer; Anti-DNase B; Throat Culture; Complete Blood Count;
+    ESR; CRP; ECG; Echocardiogram.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; can cause permanent heart-valve damage.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Treat streptococcal throat infections appropriately; Complete prescribed antibiotic treatment;
+    Follow secondary prevention when recommended.
+  source: src-v1-unsourced
+  status: draft

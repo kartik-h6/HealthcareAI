@@ -1,0 +1,75 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: diabetes-mellitus
+name: Diabetes Mellitus
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: polyphagia
+  weight: 0.96
+  source: src-v1-unsourced
+- term: polyuria
+  weight: 0.96
+  source: src-v1-unsourced
+- term: polydipsia
+  weight: 0.95
+  source: src-v1-unsourced
+- term: dry skin
+  weight: 0.77
+  source: src-v1-unsourced
+- term: blurred vision
+  weight: 0.76
+  source: src-v1-unsourced
+- term: excessive thirst
+  weight: 0.75
+  source: src-v1-unsourced
+- term: excessive hunger
+  weight: 0.75
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.74
+  source: src-v1-unsourced
+- term: frequent urination
+  weight: 0.74
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Non-starchy vegetables; whole grains; legumes; lean protein; nuts; controlled portions
+    of fruit; water. Avoid: Sugary drinks; sweets; refined carbohydrates; excessive fried foods; highly
+    processed foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Brisk walking; cycling; swimming; strength training; stretching. Suggested duration:
+    30-45 minutes, 5 days/week.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Metformin; insulin; other glucose-lowering medicines as prescribed. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Endocrinologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Fasting Blood Glucose; HbA1c; Oral Glucose Tolerance Test; Random
+    Blood Glucose; Urine Glucose.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate; may become serious if poorly controlled.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain a healthy weight; Exercise regularly; Limit excess sugar and refined carbohydrates.
+  source: src-v1-unsourced
+  status: draft

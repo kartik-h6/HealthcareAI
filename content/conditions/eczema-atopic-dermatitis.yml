@@ -1,0 +1,63 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: eczema-atopic-dermatitis
+name: Eczema (Atopic Dermatitis)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: itching
+  weight: 0.95
+  source: src-v1-unsourced
+- term: eczema like rash
+  weight: 0.95
+  source: src-v1-unsourced
+- term: dry skin patch
+  weight: 0.77
+  source: src-v1-unsourced
+- term: skin rash
+  weight: 0.76
+  source: src-v1-unsourced
+- term: peeling skin
+  weight: 0.76
+  source: src-v1-unsourced
+- term: red skin
+  weight: 0.75
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; fish; lean protein; adequate water. Avoid: Known
+    individual food triggers; highly processed foods when they worsen symptoms.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; gentle yoga; stretching. Suggested duration: 20-30 minutes, most
+    days; avoid activities that severely irritate the skin.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Moisturizers; topical corticosteroids; topical calcineurin inhibitors; other prescribed
+    therapies. Type: Prescription/OTC.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Dermatologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count when indicated; Total IgE; Allergy Testing;
+    Skin Swab when infection is suspected.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; severe cases may become infected.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Moisturize skin regularly; Avoid known skin irritants; Use gentle fragrance-free products.
+  source: src-v1-unsourced
+  status: draft

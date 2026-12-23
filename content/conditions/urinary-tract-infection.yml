@@ -1,0 +1,66 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: urinary-tract-infection
+name: Urinary Tract Infection
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: frequent urination
+  weight: 0.94
+  source: src-v1-unsourced
+- term: painful urination
+  weight: 0.94
+  source: src-v1-unsourced
+- term: fever
+  weight: 0.76
+  source: src-v1-unsourced
+- term: blood in urine
+  weight: 0.75
+  source: src-v1-unsourced
+- term: cloudy urine
+  weight: 0.75
+  source: src-v1-unsourced
+- term: burning urination
+  weight: 0.74
+  source: src-v1-unsourced
+- term: lower abdominal pain
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Water; fruits; vegetables; balanced meals; adequate fluids. Avoid: Excessive alcohol;
+    excessive caffeine if it worsens urinary symptoms; dehydration.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Rest during acute symptoms; gentle walking after improvement; stretching. Suggested
+    duration: 10-20 minutes, gradually increased after symptoms improve.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Appropriate antibiotics when bacterial infection is diagnosed; symptom relief when
+    appropriate. Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Urologist / General Physician.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Urinalysis; Urine Culture; Complete Blood Count when indicated;
+    Kidney Function Tests when complicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Usually Mild to Moderate; kidney infection or sepsis can occur.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Maintain good personal hygiene; Drink adequate fluids; Do not delay urination.
+  source: src-v1-unsourced
+  status: draft

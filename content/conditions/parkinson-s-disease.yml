@@ -1,0 +1,66 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: parkinson-s-disease
+name: Parkinson's Disease
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: muscle weakness
+  weight: 0.95
+  source: src-v1-unsourced
+- term: hand tremor
+  weight: 0.93
+  source: src-v1-unsourced
+- term: difficulty walking
+  weight: 0.79
+  source: src-v1-unsourced
+- term: difficulty writing
+  weight: 0.79
+  source: src-v1-unsourced
+- term: slow heartbeat
+  weight: 0.78
+  source: src-v1-unsourced
+- term: difficulty speaking
+  weight: 0.76
+  source: src-v1-unsourced
+- term: poor balance
+  weight: 0.76
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Vegetables; fruits; whole grains; legumes; fish; fiber; adequate water; balanced
+    protein. Avoid: Excessive processed foods; excessive saturated fat; inadequate fluids.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; balance exercises; stretching; strength training; cycling. Suggested duration:
+    30-45 minutes, 3-5 days/week.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Levodopa combinations; dopamine agonists; MAO-B inhibitors; other prescribed therapies.
+    Type: Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Neurologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; Thyroid Function Tests; Vitamin B12; Metabolic
+    Panel; Brain MRI when required.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate to High; progressive neurological disorder.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Exercise regularly as appropriate; Prevent falls; Attend regular medical follow-ups.
+  source: src-v1-unsourced
+  status: draft

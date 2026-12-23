@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: sickle-cell-disease
+name: Sickle Cell Disease
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: bone pain
+  weight: 0.97
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.94
+  source: src-v1-unsourced
+- term: jaundice
+  weight: 0.77
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: persistent fatigue
+  weight: 0.75
+  source: src-v1-unsourced
+- term: swollen legs
+  weight: 0.73
+  source: src-v1-unsourced
+- term: shortness of breath
+  weight: 0.71
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Adequate water; lean protein; fruits; vegetables; whole grains; folate-rich foods;
+    nutrient-dense meals. Avoid: Dehydration; excessive alcohol; skipping meals; highly processed foods.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; swimming; gentle cycling; stretching; low-impact exercise. Suggested duration:
+    20-30 minutes, as tolerated; avoid dehydration and extreme exertion.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Hydroxyurea; pain-management medicines; transfusion or other disease-specific treatments
+    when indicated. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Hematologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Hemoglobin Electrophoresis; Sickle Cell Test; Complete Blood
+    Count; Reticulocyte Count; Bilirubin; Genetic Testing when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High; chronic condition with potentially serious complications.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Attend genetic counseling when appropriate; Maintain good hydration; Avoid known triggers and
+    seek regular specialist care.
+  source: src-v1-unsourced
+  status: draft

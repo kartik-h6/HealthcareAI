@@ -1,0 +1,69 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: long-covid
+name: Long COVID
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: shortness of breath
+  weight: 0.96
+  source: src-v1-unsourced
+- term: persistent fatigue
+  weight: 0.96
+  source: src-v1-unsourced
+- term: headache
+  weight: 0.78
+  source: src-v1-unsourced
+- term: joint pain
+  weight: 0.76
+  source: src-v1-unsourced
+- term: persistent cough
+  weight: 0.75
+  source: src-v1-unsourced
+- term: loss of smell
+  weight: 0.75
+  source: src-v1-unsourced
+- term: brain fog
+  weight: 0.74
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Protein-rich foods; vegetables; fruits; whole grains; healthy fats; adequate water;
+    balanced nutrient-dense meals. Avoid: Excessive alcohol; highly processed foods; excessive sugary
+    drinks; skipping meals.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Gentle walking; stretching; breathing exercises; gradual strengthening; pacing activities.
+    Suggested duration: Avoid pushing through severe fatigue or post-exertional worsening; increase activity
+    gradually.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Symptom-specific treatment; rehabilitation; treatment of individual complications;
+    no single medicine cures Long COVID. Type: Supportive/Prescription.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: General Physician / Internal Medicine Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Complete Blood Count; CRP; ESR; Thyroid Function Tests; Ferritin;
+    Vitamin B12; Kidney and Liver Function Tests when indicated.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Variable; symptoms range from mild to significantly disabling.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Reduce risk of acute COVID-19 infection; Follow recommended vaccination guidance; Seek medical
+    evaluation for persistent symptoms after infection.
+  source: src-v1-unsourced
+  status: draft

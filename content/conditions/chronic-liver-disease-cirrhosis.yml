@@ -1,0 +1,68 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: chronic-liver-disease-cirrhosis
+name: Chronic Liver Disease (Cirrhosis)
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: abdominal fluid accumulation
+  weight: 0.95
+  source: src-v1-unsourced
+- term: jaundice
+  weight: 0.94
+  source: src-v1-unsourced
+- term: weight loss
+  weight: 0.8
+  source: src-v1-unsourced
+- term: dark urine
+  weight: 0.77
+  source: src-v1-unsourced
+- term: abdominal swelling
+  weight: 0.75
+  source: src-v1-unsourced
+- term: loss of appetite
+  weight: 0.73
+  source: src-v1-unsourced
+- term: fatigue
+  weight: 0.73
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Adequate protein; vegetables; fruits; whole grains; nutrient-dense foods; controlled
+    sodium when advised. Avoid: Alcohol; excessive sodium; raw or unsafe foods when medically restricted;
+    unnecessary herbal supplements.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; cycling; gentle strength training; balance exercises; stretching. Suggested
+    duration: 20-30 minutes, most days, according to medical condition.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Medicines for fluid retention, portal hypertension, encephalopathy, and underlying
+    liver disease as prescribed. Type: Prescription/Specialist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Hepatologist / Gastroenterologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Liver Function Tests; Bilirubin; Albumin; PT/INR; Complete Blood
+    Count; Viral Hepatitis Tests; Kidney Function Tests.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: High to Critical; advanced disease can cause liver failure.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Avoid excessive alcohol; Prevent hepatitis through vaccination and safe practices; Manage metabolic
+    conditions and maintain a healthy weight.
+  source: src-v1-unsourced
+  status: draft

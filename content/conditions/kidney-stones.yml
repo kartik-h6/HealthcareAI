@@ -1,0 +1,67 @@
+# Imported from the earlier project's dataset. No source was recorded there,
+# so every claim below points at a placeholder. Do not publish until each
+# statement is checked against a real reference in content/sources.yml.
+# Symptom weights are prevalence in that project's generated training set.
+slug: kidney-stones
+name: Kidney Stones
+icd10: null
+body_system: unclassified
+status: draft
+last_reviewed_on: null
+symptoms:
+- term: blood in urine
+  weight: 0.95
+  source: src-v1-unsourced
+- term: flank pain
+  weight: 0.94
+  source: src-v1-unsourced
+- term: painful urination
+  weight: 0.77
+  source: src-v1-unsourced
+- term: nausea
+  weight: 0.77
+  source: src-v1-unsourced
+- term: frequent urination
+  weight: 0.75
+  source: src-v1-unsourced
+- term: vomiting
+  weight: 0.72
+  source: src-v1-unsourced
+- term: kidney pain
+  weight: 0.71
+  source: src-v1-unsourced
+red_flags: []
+content:
+- kind: diet
+  body: 'Recommended: Water; fruits; vegetables; normal dietary calcium unless otherwise advised; balanced
+    meals. Avoid: Excess salt; excessive animal protein; high-risk foods depending on stone type; sugary
+    drinks.'
+  source: src-v1-unsourced
+  status: draft
+- kind: activity
+  body: 'Activity: Walking; light cycling; stretching; moderate activity with adequate hydration. Suggested
+    duration: 20-30 minutes, most days.'
+  source: src-v1-unsourced
+  status: draft
+- kind: medicine
+  body: 'Medicine: Pain-relief medicines; medical expulsive therapy in selected cases; treatment based
+    on stone type. Type: Prescription/OTC.'
+  source: src-v1-unsourced
+  status: draft
+- kind: specialist
+  body: 'Specialist to consult: Urologist.'
+  source: src-v1-unsourced
+  status: draft
+- kind: tests
+  body: 'Investigations usually ordered: Urinalysis; Serum Creatinine; Blood Urea Nitrogen; Calcium; Uric
+    Acid; Urine Culture.'
+  source: src-v1-unsourced
+  status: draft
+- kind: severity
+  body: 'Typical severity: Moderate; obstruction or infection can become serious.'
+  source: src-v1-unsourced
+  status: draft
+- kind: prevention
+  body: Drink adequate water; Limit excessive salt; Follow dietary advice based on stone type.
+  source: src-v1-unsourced
+  status: draft
